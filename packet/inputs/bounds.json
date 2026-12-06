@@ -1,0 +1,77 @@
+{
+  "rules": [],
+  "sources": [
+    {
+      "id": "build-lower",
+      "direction": "bound",
+      "status": "published",
+      "statement": "For all integers w,n >= 3 the star chromatic index of T(w,n) is at least six.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "52cd26d3f4c171ad8581d955d0e941efe2a3eed07864418b27323ea8dad3884f",
+      "entry": 102,
+      "source": "Edition and literature record",
+      "object": "c67d02c0c82af49d2845f0d3444867f9c8369ff9",
+      "locator": "Holub et al., arXiv:2005.02864v2, Corollary 2, p. 7, applied to C_w x P_n after deleting V(x,n-1). Archived theorem and page check.",
+      "original_paper": {
+        "url": "https://arxiv.org/pdf/2005.02864v2",
+        "retrieved_utc": "2026-11-29",
+        "sha256": "44a719acc46ef3eb9df072394e26f595f6d7c96f38facfcce3778f2f38a24b40",
+        "locator": "Corollary 2, p. 7"
+      }
+    },
+    {
+      "id": "build-lower",
+      "direction": "bound",
+      "status": "published",
+      "statement": "For all integers w,n >= 3 the star chromatic index of T(w,n) is at least six.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "2d925bb18ffd3a10637d3bd98fbad3bc15a0d8756508746cb54a15be2ba02ce2",
+      "entry": 103,
+      "source": "Edition and literature record",
+      "object": "8d1b9ce456d1d3ffa8f10c53df455f07735d90c2",
+      "locator": "Holub et al., arXiv:2005.02864v2, Corollary 2, p. 7, applied to C_w x P_n after deleting V(x,n-1). Edition fingerprint in the holub.pdf row.",
+      "original_paper": {
+        "url": "https://arxiv.org/pdf/2005.02864v2",
+        "retrieved_utc": "2026-11-29",
+        "sha256": "44a719acc46ef3eb9df072394e26f595f6d7c96f38facfcce3778f2f38a24b40",
+        "locator": "Corollary 2, p. 7"
+      }
+    },
+    {
+      "id": "build-upper",
+      "direction": "bound",
+      "status": "published",
+      "statement": "For all integers w,n >= 3 the star chromatic index of T(w,n) is at most seven.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "52cd26d3f4c171ad8581d955d0e941efe2a3eed07864418b27323ea8dad3884f",
+      "entry": 104,
+      "source": "Edition and literature record",
+      "object": "c67d02c0c82af49d2845f0d3444867f9c8369ff9",
+      "locator": "Holub et al., arXiv:2005.02864v2, Theorem 11, p. 10, (m,n)=(min(w,n),max(w,n)). Archived theorem and page check.",
+      "original_paper": {
+        "url": "https://arxiv.org/pdf/2005.02864v2",
+        "retrieved_utc": "2026-11-29",
+        "sha256": "44a719acc46ef3eb9df072394e26f595f6d7c96f38facfcce3778f2f38a24b40",
+        "locator": "Theorem 11, p. 10"
+      }
+    },
+    {
+      "id": "build-upper",
+      "direction": "bound",
+      "status": "published",
+      "statement": "For all integers w,n >= 3 the star chromatic index of T(w,n) is at most seven.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "2d925bb18ffd3a10637d3bd98fbad3bc15a0d8756508746cb54a15be2ba02ce2",
+      "entry": 105,
+      "source": "Edition and literature record",
+      "object": "8d1b9ce456d1d3ffa8f10c53df455f07735d90c2",
+      "locator": "Holub et al., arXiv:2005.02864v2, Theorem 11, p. 10, (m,n)=(min(w,n),max(w,n)). Edition fingerprint in the holub.pdf row.",
+      "original_paper": {
+        "url": "https://arxiv.org/pdf/2005.02864v2",
+        "retrieved_utc": "2026-11-29",
+        "sha256": "44a719acc46ef3eb9df072394e26f595f6d7c96f38facfcce3778f2f38a24b40",
+        "locator": "Theorem 11, p. 10"
+      }
+    }
+  ]
+}

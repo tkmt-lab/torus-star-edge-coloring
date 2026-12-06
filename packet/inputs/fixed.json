@@ -1,0 +1,861 @@
+{
+  "rules": [
+    {
+      "id": "fixed-w4",
+      "width": 4,
+      "kind": "multiples",
+      "values": [
+        2
+      ]
+    },
+    {
+      "id": "fixed-w8",
+      "width": 8,
+      "kind": "multiples",
+      "values": [
+        2
+      ]
+    },
+    {
+      "id": "fixed-w9",
+      "width": 9,
+      "kind": "multiples",
+      "values": [
+        3
+      ]
+    },
+    {
+      "id": "fixed-w10",
+      "width": 10,
+      "kind": "multiples",
+      "values": [
+        4
+      ]
+    },
+    {
+      "id": "fixed-w13",
+      "width": 13,
+      "kind": "multiples",
+      "values": [
+        12
+      ]
+    },
+    {
+      "id": "fixed-w14",
+      "width": 14,
+      "kind": "multiples",
+      "values": [
+        4
+      ]
+    },
+    {
+      "id": "fixed-w15",
+      "width": 15,
+      "kind": "multiples",
+      "values": [
+        3
+      ]
+    },
+    {
+      "id": "fixed-w16",
+      "width": 16,
+      "kind": "multiples",
+      "values": [
+        2
+      ]
+    },
+    {
+      "id": "fixed-w17",
+      "width": 17,
+      "kind": "multiples",
+      "values": [
+        12
+      ]
+    },
+    {
+      "id": "fixed-w18",
+      "width": 18,
+      "kind": "multiples",
+      "values": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "fixed-w19",
+      "width": 19,
+      "kind": "multiples",
+      "values": []
+    }
+  ],
+  "sources": [
+    {
+      "id": "fixed-w4",
+      "direction": "yes",
+      "status": "verified",
+      "statement": "For every integer n >= 3 divisible by 2, the simple torus C_4 x C_n admits a star edge-coloring with at most six colors.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "ac91a3d34d54ef3dc1b9ee05100b4e677d7156151f1434c0defe8c847c265243",
+      "entry": 20,
+      "source": "Width-four row and mask calculation",
+      "object": "61d242b782e1b5c22f4f38d5a6e9844ea47a63ab",
+      "locator": "Width-four review, w=4, all integers n >= 3. 引用を使わない共通下界と上界構成, six-color blocks of lengths 4 and 6 with a common three-row prefix. Proof read before the independent recomputation.",
+      "original_paper": {
+        "url": "https://arxiv.org/pdf/2005.02864v2",
+        "retrieved_utc": "2026-11-29",
+        "sha256": "44a719acc46ef3eb9df072394e26f595f6d7c96f38facfcce3778f2f38a24b40",
+        "locator": "Theorem 6, p. 8 (even heights)"
+      }
+    },
+    {
+      "id": "fixed-w4",
+      "direction": "yes",
+      "status": "verified",
+      "statement": "For every integer n >= 3 divisible by 2, the simple torus C_4 x C_n admits a star edge-coloring with at most six colors.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "4327d90216ef28afe5676379cc29caf0bf449a037bf137a2e4c244de91c6fa6f",
+      "entry": 21,
+      "source": "Width-four row and mask calculation",
+      "object": "4693315a7490314bae714e7c217b599246402c5d",
+      "locator": "Width-four review, w=4. the six-color cyclic words beginning 34515030. Finite premise for the all-height argument in the accompanying report."
+    },
+    {
+      "id": "fixed-w4",
+      "direction": "no",
+      "status": "verified",
+      "statement": "For every integer n >= 3 not divisible by 2, the simple torus C_4 x C_n admits no star edge-coloring with at most six colors.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "ac91a3d34d54ef3dc1b9ee05100b4e677d7156151f1434c0defe8c847c265243",
+      "entry": 22,
+      "source": "Width-four row and mask calculation",
+      "object": "61d242b782e1b5c22f4f38d5a6e9844ea47a63ab",
+      "locator": "Width-four review, w=4, all integers n >= 3. 紙の点検, steps 1–4, and 実色名で再構成した有限グラフ, the bipartition on literal row/mask states. Proof read before the independent recomputation.",
+      "original_paper": {
+        "url": "https://arxiv.org/pdf/2005.02864v2",
+        "retrieved_utc": "2026-11-29",
+        "sha256": "44a719acc46ef3eb9df072394e26f595f6d7c96f38facfcce3778f2f38a24b40",
+        "locator": "Theorem 5, p. 7 (height three by transposition); Proposition 1 and Theorem 7, p. 8 (odd-height context)"
+      }
+    },
+    {
+      "id": "fixed-w4",
+      "direction": "no",
+      "status": "verified",
+      "statement": "For every integer n >= 3 not divisible by 2, the simple torus C_4 x C_n admits no star edge-coloring with at most six colors.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "d9853ebd6901dee1c9420add85f128e543562fa9e8fa74e3e7c749d32f2de020",
+      "entry": 23,
+      "source": "Width-four row and mask calculation",
+      "object": "119ecbef1d1bda0d614a654ec4857713742f7e28",
+      "locator": "Width-four review, w=4. physical_rows line, bipartite YES. Finite premise for the all-height argument in the accompanying report."
+    },
+    {
+      "id": "fixed-w8",
+      "direction": "yes",
+      "status": "verified",
+      "statement": "For every integer n >= 3 divisible by 2, the simple torus C_8 x C_n admits a star edge-coloring with at most six colors.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "4726e84e725cfef10d377200260b83a3255464281d22dc4248a30467dbad8481",
+      "entry": 24,
+      "source": "Complete horizontal rings",
+      "object": "30611cb7d86c239e7f18e71f6426da0de5130a10",
+      "locator": "A1, w=8, all integers n >= 3. 十分条件, the four ordered joins of the height-4 and height-6 blocks."
+    },
+    {
+      "id": "fixed-w8",
+      "direction": "yes",
+      "status": "verified",
+      "statement": "For fixed w = 8 and every integer n >= 3, item A1 asks for the admissible heights of the simple torus C_w x C_n under proper edge-colorings with at most six colors excluding bichromatic simple four-edge paths and four-cycles.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "ad0396157e9ffcf0ee82f7abea9c63efea5e26584ceda11a6bf14a7fda26a165",
+      "entry": 25,
+      "source": "Graph, domain and hypotheses",
+      "object": "836eba5c8090298f498a3f56c2322a7d3001c56d",
+      "locator": "A1, fields model, indices, definitions and claims, specialized to w=8. Domain of the construction implication."
+    },
+    {
+      "id": "fixed-w8",
+      "direction": "yes",
+      "status": "verified",
+      "statement": "For every integer n >= 3 divisible by 2, the simple torus C_8 x C_n admits a star edge-coloring with at most six colors.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "5315145bfa4feef2980c1fda48901a6ac7ab306fbfe8c1a7d3bd3d01bb94288a",
+      "entry": 26,
+      "source": "Complete horizontal rings",
+      "object": "d9b0c5c1567dbc11fe9b352d6fce4c6edba639b5",
+      "locator": "A1, w=8. four, six and checks for 4, 6, 10. Finite premise for the all-height argument in the accompanying report."
+    },
+    {
+      "id": "fixed-w8",
+      "direction": "no",
+      "status": "verified",
+      "statement": "For every integer n >= 3 not divisible by 2, the simple torus C_8 x C_n admits no star edge-coloring with at most six colors.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "4726e84e725cfef10d377200260b83a3255464281d22dc4248a30467dbad8481",
+      "entry": 27,
+      "source": "Complete horizontal rings",
+      "object": "30611cb7d86c239e7f18e71f6426da0de5130a10",
+      "locator": "A1, w=8, all integers n >= 3. 水平行の被覆 through 色名を復元した周期, four (H,V) layers, component periods 2,4,8,16."
+    },
+    {
+      "id": "fixed-w8",
+      "direction": "no",
+      "status": "verified",
+      "statement": "For fixed w = 8 and every integer n >= 3, item A1 asks for the admissible heights of the simple torus C_w x C_n under proper edge-colorings with at most six colors excluding bichromatic simple four-edge paths and four-cycles.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "ad0396157e9ffcf0ee82f7abea9c63efea5e26584ceda11a6bf14a7fda26a165",
+      "entry": 28,
+      "source": "Graph, domain and hypotheses",
+      "object": "836eba5c8090298f498a3f56c2322a7d3001c56d",
+      "locator": "A1, fields model, indices, definitions and claims, specialized to w=8. Domain of the exclusion implication."
+    },
+    {
+      "id": "fixed-w8",
+      "direction": "no",
+      "status": "verified",
+      "statement": "For every integer n >= 3 not divisible by 2, the simple torus C_8 x C_n admits no star edge-coloring with at most six colors.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "71b2d219b5de8d8b72ceb5c0a53915eaadb7e0279e673f698002a492e8767564",
+      "entry": 29,
+      "source": "Complete horizontal rings",
+      "object": "c1220bacbc9cdeb2b0611c3ce89d0632e93451f7",
+      "locator": "A1, w=8. 8.explicit and 8.group, component_counts_by_period. Finite premise for the all-height argument in the accompanying report."
+    },
+    {
+      "id": "fixed-w9",
+      "direction": "yes",
+      "status": "verified",
+      "statement": "For every integer n >= 3 divisible by 3, the simple torus C_9 x C_n admits a star edge-coloring with at most six colors.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "4726e84e725cfef10d377200260b83a3255464281d22dc4248a30467dbad8481",
+      "entry": 30,
+      "source": "Complete horizontal rings",
+      "object": "30611cb7d86c239e7f18e71f6426da0de5130a10",
+      "locator": "A1, w=9, all integers n >= 3. 十分条件, height-3 physical witness and vertical covering."
+    },
+    {
+      "id": "fixed-w9",
+      "direction": "yes",
+      "status": "verified",
+      "statement": "For fixed w = 9 and every integer n >= 3, item A1 asks for the admissible heights of the simple torus C_w x C_n under proper edge-colorings with at most six colors excluding bichromatic simple four-edge paths and four-cycles.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "ad0396157e9ffcf0ee82f7abea9c63efea5e26584ceda11a6bf14a7fda26a165",
+      "entry": 31,
+      "source": "Graph, domain and hypotheses",
+      "object": "836eba5c8090298f498a3f56c2322a7d3001c56d",
+      "locator": "A1, fields model, indices, definitions and claims, specialized to w=9. Domain of the construction implication."
+    },
+    {
+      "id": "fixed-w9",
+      "direction": "yes",
+      "status": "verified",
+      "statement": "For every integer n >= 3 divisible by 3, the simple torus C_9 x C_n admits a star edge-coloring with at most six colors.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "1b0248e87b300742373cc20de2589ebec1bc0abafc2a30521b4a6dbb56e651ad",
+      "entry": 32,
+      "source": "Complete horizontal rings",
+      "object": "b71ce05f8237f2f7256b2c0a8e6baf9439fb3981",
+      "locator": "A1, w=9. SAT record w=9,n=3, physical colors. Finite premise for the all-height argument in the accompanying report."
+    },
+    {
+      "id": "fixed-w9",
+      "direction": "no",
+      "status": "verified",
+      "statement": "For every integer n >= 3 not divisible by 3, the simple torus C_9 x C_n admits no star edge-coloring with at most six colors.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "4726e84e725cfef10d377200260b83a3255464281d22dc4248a30467dbad8481",
+      "entry": 33,
+      "source": "Complete horizontal rings",
+      "object": "30611cb7d86c239e7f18e71f6426da0de5130a10",
+      "locator": "A1, w=9, all integers n >= 3. 水平行の被覆 through 色名を復元した周期, four (H,V) layers, periods 3,12."
+    },
+    {
+      "id": "fixed-w9",
+      "direction": "no",
+      "status": "verified",
+      "statement": "For fixed w = 9 and every integer n >= 3, item A1 asks for the admissible heights of the simple torus C_w x C_n under proper edge-colorings with at most six colors excluding bichromatic simple four-edge paths and four-cycles.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "ad0396157e9ffcf0ee82f7abea9c63efea5e26584ceda11a6bf14a7fda26a165",
+      "entry": 34,
+      "source": "Graph, domain and hypotheses",
+      "object": "836eba5c8090298f498a3f56c2322a7d3001c56d",
+      "locator": "A1, fields model, indices, definitions and claims, specialized to w=9. Domain of the exclusion implication."
+    },
+    {
+      "id": "fixed-w9",
+      "direction": "no",
+      "status": "verified",
+      "statement": "For every integer n >= 3 not divisible by 3, the simple torus C_9 x C_n admits no star edge-coloring with at most six colors.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "71b2d219b5de8d8b72ceb5c0a53915eaadb7e0279e673f698002a492e8767564",
+      "entry": 35,
+      "source": "Complete horizontal rings",
+      "object": "c1220bacbc9cdeb2b0611c3ce89d0632e93451f7",
+      "locator": "A1, w=9. 9.explicit and 9.group, component_counts_by_period. Finite premise for the all-height argument in the accompanying report."
+    },
+    {
+      "id": "fixed-w10",
+      "direction": "yes",
+      "status": "verified",
+      "statement": "For every integer n >= 3 divisible by 4, the simple torus C_10 x C_n admits a star edge-coloring with at most six colors.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "4726e84e725cfef10d377200260b83a3255464281d22dc4248a30467dbad8481",
+      "entry": 36,
+      "source": "Complete horizontal rings",
+      "object": "30611cb7d86c239e7f18e71f6426da0de5130a10",
+      "locator": "A1, w=10, all integers n >= 3. 十分条件, height-4 physical witness and vertical covering."
+    },
+    {
+      "id": "fixed-w10",
+      "direction": "yes",
+      "status": "verified",
+      "statement": "For fixed w = 10 and every integer n >= 3, item A1 asks for the admissible heights of the simple torus C_w x C_n under proper edge-colorings with at most six colors excluding bichromatic simple four-edge paths and four-cycles.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "ad0396157e9ffcf0ee82f7abea9c63efea5e26584ceda11a6bf14a7fda26a165",
+      "entry": 37,
+      "source": "Graph, domain and hypotheses",
+      "object": "836eba5c8090298f498a3f56c2322a7d3001c56d",
+      "locator": "A1, fields model, indices, definitions and claims, specialized to w=10. Domain of the construction implication."
+    },
+    {
+      "id": "fixed-w10",
+      "direction": "yes",
+      "status": "verified",
+      "statement": "For every integer n >= 3 divisible by 4, the simple torus C_10 x C_n admits a star edge-coloring with at most six colors.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "1b0248e87b300742373cc20de2589ebec1bc0abafc2a30521b4a6dbb56e651ad",
+      "entry": 38,
+      "source": "Complete horizontal rings",
+      "object": "b71ce05f8237f2f7256b2c0a8e6baf9439fb3981",
+      "locator": "A1, w=10. SAT record w=10,n=4, physical colors. Finite premise for the all-height argument in the accompanying report."
+    },
+    {
+      "id": "fixed-w10",
+      "direction": "no",
+      "status": "verified",
+      "statement": "For every integer n >= 3 not divisible by 4, the simple torus C_10 x C_n admits no star edge-coloring with at most six colors.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "4726e84e725cfef10d377200260b83a3255464281d22dc4248a30467dbad8481",
+      "entry": 39,
+      "source": "Complete horizontal rings",
+      "object": "30611cb7d86c239e7f18e71f6426da0de5130a10",
+      "locator": "A1, w=10, all integers n >= 3. 水平行の被覆 through 色名を復元した周期, three horizontal rows, period 4."
+    },
+    {
+      "id": "fixed-w10",
+      "direction": "no",
+      "status": "verified",
+      "statement": "For fixed w = 10 and every integer n >= 3, item A1 asks for the admissible heights of the simple torus C_w x C_n under proper edge-colorings with at most six colors excluding bichromatic simple four-edge paths and four-cycles.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "ad0396157e9ffcf0ee82f7abea9c63efea5e26584ceda11a6bf14a7fda26a165",
+      "entry": 40,
+      "source": "Graph, domain and hypotheses",
+      "object": "836eba5c8090298f498a3f56c2322a7d3001c56d",
+      "locator": "A1, fields model, indices, definitions and claims, specialized to w=10. Domain of the exclusion implication."
+    },
+    {
+      "id": "fixed-w10",
+      "direction": "no",
+      "status": "verified",
+      "statement": "For every integer n >= 3 not divisible by 4, the simple torus C_10 x C_n admits no star edge-coloring with at most six colors.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "71b2d219b5de8d8b72ceb5c0a53915eaadb7e0279e673f698002a492e8767564",
+      "entry": 41,
+      "source": "Complete horizontal rings",
+      "object": "c1220bacbc9cdeb2b0611c3ce89d0632e93451f7",
+      "locator": "A1, w=10. 10.explicit and 10.group, component_counts_by_period. Finite premise for the all-height argument in the accompanying report."
+    },
+    {
+      "id": "fixed-w13",
+      "direction": "yes",
+      "status": "verified",
+      "statement": "For every integer n >= 3 divisible by 12, the simple torus C_13 x C_n admits a star edge-coloring with at most six colors.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "4726e84e725cfef10d377200260b83a3255464281d22dc4248a30467dbad8481",
+      "entry": 42,
+      "source": "Complete horizontal rings",
+      "object": "30611cb7d86c239e7f18e71f6426da0de5130a10",
+      "locator": "A1, w=13, all integers n >= 3. 十分条件, height-12 witness and vertical covering."
+    },
+    {
+      "id": "fixed-w13",
+      "direction": "yes",
+      "status": "verified",
+      "statement": "For fixed w = 13 and every integer n >= 3, item A1 asks for the admissible heights of the simple torus C_w x C_n under proper edge-colorings with at most six colors excluding bichromatic simple four-edge paths and four-cycles.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "ad0396157e9ffcf0ee82f7abea9c63efea5e26584ceda11a6bf14a7fda26a165",
+      "entry": 43,
+      "source": "Graph, domain and hypotheses",
+      "object": "836eba5c8090298f498a3f56c2322a7d3001c56d",
+      "locator": "A1, fields model, indices, definitions and claims, specialized to w=13. Domain of the construction implication."
+    },
+    {
+      "id": "fixed-w13",
+      "direction": "yes",
+      "status": "verified",
+      "statement": "For every integer n >= 3 divisible by 12, the simple torus C_13 x C_n admits a star edge-coloring with at most six colors.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "ecfca6c73a0b065b71b956637357ae469fe91393b657d6392fd05248932cbd48",
+      "entry": 44,
+      "source": "Complete horizontal rings",
+      "object": "f98209056c91a773439125ff34004f50393ec988",
+      "locator": "A1, w=13. 12.rows, all 312 edges. Finite premise for the all-height argument in the accompanying report."
+    },
+    {
+      "id": "fixed-w13",
+      "direction": "no",
+      "status": "verified",
+      "statement": "For every integer n >= 3 not divisible by 12, the simple torus C_13 x C_n admits no star edge-coloring with at most six colors.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "4726e84e725cfef10d377200260b83a3255464281d22dc4248a30467dbad8481",
+      "entry": 45,
+      "source": "Complete horizontal rings",
+      "object": "30611cb7d86c239e7f18e71f6426da0de5130a10",
+      "locator": "A1, w=13, all integers n >= 3. 幅13で12語に絞る論証 and 色名を復元した周期, horizontal residual period 2 and vertical period 12."
+    },
+    {
+      "id": "fixed-w13",
+      "direction": "no",
+      "status": "verified",
+      "statement": "For fixed w = 13 and every integer n >= 3, item A1 asks for the admissible heights of the simple torus C_w x C_n under proper edge-colorings with at most six colors excluding bichromatic simple four-edge paths and four-cycles.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "ad0396157e9ffcf0ee82f7abea9c63efea5e26584ceda11a6bf14a7fda26a165",
+      "entry": 46,
+      "source": "Graph, domain and hypotheses",
+      "object": "836eba5c8090298f498a3f56c2322a7d3001c56d",
+      "locator": "A1, fields model, indices, definitions and claims, specialized to w=13. Domain of the exclusion implication."
+    },
+    {
+      "id": "fixed-w13",
+      "direction": "no",
+      "status": "verified",
+      "statement": "For every integer n >= 3 not divisible by 12, the simple torus C_13 x C_n admits no star edge-coloring with at most six colors.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "71b2d219b5de8d8b72ceb5c0a53915eaadb7e0279e673f698002a492e8767564",
+      "entry": 47,
+      "source": "Complete horizontal rings",
+      "object": "c1220bacbc9cdeb2b0611c3ce89d0632e93451f7",
+      "locator": "A1, w=13. 13.explicit and 13.group, contrasted with horizontal residual13. Finite premise for the all-height argument in the accompanying report."
+    },
+    {
+      "id": "fixed-w14",
+      "direction": "yes",
+      "status": "verified",
+      "statement": "For every integer n >= 3 divisible by 4, the simple torus C_14 x C_n admits a star edge-coloring with at most six colors.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "37b466a6954fbe6fa4aa0468d0b2d97c96180ed0334663ab4ed97cf733e55cf4",
+      "entry": 48,
+      "source": "Five-column residue calculation",
+      "object": "f88c9bbcdbc0f3c0f3270f6bae310d182516030f",
+      "locator": "B1, w=14, all integers n >= 3. 十分条件と継ぎ目, B1_height4 and its vertical covers."
+    },
+    {
+      "id": "fixed-w14",
+      "direction": "yes",
+      "status": "verified",
+      "statement": "For fixed w = 14 and every integer n >= 3, item B1 asks for the admissible heights of the simple torus C_w x C_n under proper edge-colorings with at most six colors excluding bichromatic simple four-edge paths and four-cycles.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "01090958f5f0cd4393418983bfc254aa6ea6ebb799657ace929cc7f0cdcd9b15",
+      "entry": 49,
+      "source": "Graph, domain and hypotheses",
+      "object": "4c20b5bcdb3c48800fd45a010a08f36233818612",
+      "locator": "B1, fields model, indices, definitions and claims, specialized to w=14. Domain of the construction implication."
+    },
+    {
+      "id": "fixed-w14",
+      "direction": "yes",
+      "status": "verified",
+      "statement": "For every integer n >= 3 divisible by 4, the simple torus C_14 x C_n admits a star edge-coloring with at most six colors.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "2019aed6aba44f3b7b23c2aa3c3694fa7e61c4ca8fd7d02b8decbba682d5db9c",
+      "entry": 50,
+      "source": "Five-column residue calculation",
+      "object": "012fde5f70487924d7ebca7f6be7c239570ccab3",
+      "locator": "B1, w=14. B1_height4, four rows of H,V words. Finite premise for the all-height argument in the accompanying report."
+    },
+    {
+      "id": "fixed-w14",
+      "direction": "no",
+      "status": "verified",
+      "statement": "For every integer n >= 3 not divisible by 4, the simple torus C_14 x C_n admits no star edge-coloring with at most six colors.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "37b466a6954fbe6fa4aa0468d0b2d97c96180ed0334663ab4ed97cf733e55cf4",
+      "entry": 51,
+      "source": "Five-column residue calculation",
+      "object": "f88c9bbcdbc0f3c0f3270f6bae310d182516030f",
+      "locator": "B1, w=14, all integers n >= 3. 全高に及ぶ必要条件, steps 1–3, phase modulo 4."
+    },
+    {
+      "id": "fixed-w14",
+      "direction": "no",
+      "status": "verified",
+      "statement": "For fixed w = 14 and every integer n >= 3, item B1 asks for the admissible heights of the simple torus C_w x C_n under proper edge-colorings with at most six colors excluding bichromatic simple four-edge paths and four-cycles.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "01090958f5f0cd4393418983bfc254aa6ea6ebb799657ace929cc7f0cdcd9b15",
+      "entry": 52,
+      "source": "Graph, domain and hypotheses",
+      "object": "4c20b5bcdb3c48800fd45a010a08f36233818612",
+      "locator": "B1, fields model, indices, definitions and claims, specialized to w=14. Domain of the exclusion implication."
+    },
+    {
+      "id": "fixed-w14",
+      "direction": "no",
+      "status": "verified",
+      "statement": "For every integer n >= 3 not divisible by 4, the simple torus C_14 x C_n admits no star edge-coloring with at most six colors.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "6a67a8cbe76b58600b3a5d30556d9d31876a57b00873de8680e25d20b4d71b0a",
+      "entry": 53,
+      "source": "Five-column residue calculation",
+      "object": "a6fc2eb316be214ab8194a6c5d7f07f83b49857b",
+      "locator": "B1, w=14. covers.14.phase, literal vertices and forward arcs. Finite premise for the all-height argument in the accompanying report."
+    },
+    {
+      "id": "fixed-w15",
+      "direction": "yes",
+      "status": "verified",
+      "statement": "For every integer n >= 3 divisible by 3, the simple torus C_15 x C_n admits a star edge-coloring with at most six colors.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "97ecdd2484041f97720f878c5e1a87eceaf603e3ecc1123df73dabb42f9777f3",
+      "entry": 54,
+      "source": "Cycles of literal overlaps",
+      "object": "957a5bce68084e2dcb47123b6918151038a7ade2",
+      "locator": "C1, w=15, all integers n >= 3. 十分性　基本証人と反復, the 15-by-3 witness and its vertical covers."
+    },
+    {
+      "id": "fixed-w15",
+      "direction": "yes",
+      "status": "verified",
+      "statement": "For fixed w = 15 and every integer n >= 3, item C1 asks for the admissible heights of the simple torus C_w x C_n under proper edge-colorings with at most six colors excluding bichromatic simple four-edge paths and four-cycles.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "08da4d2b132f6aea67ac39ccf0d0b907e98ec6ecd75c97e7d158ce970c4a7eca",
+      "entry": 55,
+      "source": "Graph, domain and hypotheses",
+      "object": "3ccdbdfe5665d36e094a5f9b73d380e3e533f392",
+      "locator": "C1, fields model, indices, definitions and claims, specialized to w=15. Domain of the construction implication."
+    },
+    {
+      "id": "fixed-w15",
+      "direction": "yes",
+      "status": "verified",
+      "statement": "For every integer n >= 3 divisible by 3, the simple torus C_15 x C_n admits a star edge-coloring with at most six colors.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "30ce856a0645deb8fe4c8fd52b6b1b8172e9c3bef5b3e1596f48f283ed075ba2",
+      "entry": 56,
+      "source": "Cycles of literal overlaps",
+      "object": "3aee8f59421e1ded791b60cf93143b81cad13bf6",
+      "locator": "C1, w=15. horizontal and vertical, three rows with both seams. Finite premise for the all-height argument in the accompanying report."
+    },
+    {
+      "id": "fixed-w15",
+      "direction": "no",
+      "status": "verified",
+      "statement": "For every integer n >= 3 not divisible by 3, the simple torus C_15 x C_n admits no star edge-coloring with at most six colors.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "97ecdd2484041f97720f878c5e1a87eceaf603e3ecc1123df73dabb42f9777f3",
+      "entry": 57,
+      "source": "Cycles of literal overlaps",
+      "object": "957a5bce68084e2dcb47123b6918151038a7ade2",
+      "locator": "C1, w=15, all integers n >= 3. 必要性　全彩色を覆う矩形の貼合せ, width 15, 480 cycles of length 3."
+    },
+    {
+      "id": "fixed-w15",
+      "direction": "no",
+      "status": "verified",
+      "statement": "For fixed w = 15 and every integer n >= 3, item C1 asks for the admissible heights of the simple torus C_w x C_n under proper edge-colorings with at most six colors excluding bichromatic simple four-edge paths and four-cycles.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "08da4d2b132f6aea67ac39ccf0d0b907e98ec6ecd75c97e7d158ce970c4a7eca",
+      "entry": 58,
+      "source": "Graph, domain and hypotheses",
+      "object": "3ccdbdfe5665d36e094a5f9b73d380e3e533f392",
+      "locator": "C1, fields model, indices, definitions and claims, specialized to w=15. Domain of the exclusion implication."
+    },
+    {
+      "id": "fixed-w15",
+      "direction": "no",
+      "status": "verified",
+      "statement": "For every integer n >= 3 not divisible by 3, the simple torus C_15 x C_n admits no star edge-coloring with at most six colors.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "db4e7a5c414948ec73bfe135776e763962510c1743cba996baeb005adead1621",
+      "entry": 59,
+      "source": "Cycles of literal overlaps",
+      "object": "902f27379c841761d7b2fc1fd8aee7fc3384b7de",
+      "locator": "C1, w=15. literal_periods.15, cycles_by_length. Finite premise for the all-height argument in the accompanying report."
+    },
+    {
+      "id": "fixed-w16",
+      "direction": "yes",
+      "status": "verified",
+      "statement": "For every integer n >= 3 divisible by 2, the simple torus C_16 x C_n admits a star edge-coloring with at most six colors.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "37b466a6954fbe6fa4aa0468d0b2d97c96180ed0334663ab4ed97cf733e55cf4",
+      "entry": 60,
+      "source": "Five-column residue calculation",
+      "object": "f88c9bbcdbc0f3c0f3270f6bae310d182516030f",
+      "locator": "B2, w=16, all integers n >= 3. 十分条件と継ぎ目, B2_tile4 and B2_tile6 with common seam, followed by the horizontal fourfold cover."
+    },
+    {
+      "id": "fixed-w16",
+      "direction": "yes",
+      "status": "verified",
+      "statement": "For fixed w = 16 and every integer n >= 3, item B2 asks for the admissible heights of the simple torus C_w x C_n under proper edge-colorings with at most six colors excluding bichromatic simple four-edge paths and four-cycles.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "01090958f5f0cd4393418983bfc254aa6ea6ebb799657ace929cc7f0cdcd9b15",
+      "entry": 61,
+      "source": "Graph, domain and hypotheses",
+      "object": "4c20b5bcdb3c48800fd45a010a08f36233818612",
+      "locator": "B2, fields model, indices, definitions and claims, specialized to w=16. Domain of the construction implication."
+    },
+    {
+      "id": "fixed-w16",
+      "direction": "yes",
+      "status": "verified",
+      "statement": "For every integer n >= 3 divisible by 2, the simple torus C_16 x C_n admits a star edge-coloring with at most six colors.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "2019aed6aba44f3b7b23c2aa3c3694fa7e61c4ca8fd7d02b8decbba682d5db9c",
+      "entry": 62,
+      "source": "Five-column residue calculation",
+      "object": "012fde5f70487924d7ebca7f6be7c239570ccab3",
+      "locator": "B2, w=16. B2_tile4 and B2_tile6, first two rows and last vertical word. Finite premise for the all-height argument in the accompanying report."
+    },
+    {
+      "id": "fixed-w16",
+      "direction": "no",
+      "status": "verified",
+      "statement": "For every integer n >= 3 not divisible by 2, the simple torus C_16 x C_n admits no star edge-coloring with at most six colors.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "37b466a6954fbe6fa4aa0468d0b2d97c96180ed0334663ab4ed97cf733e55cf4",
+      "entry": 63,
+      "source": "Five-column residue calculation",
+      "object": "f88c9bbcdbc0f3c0f3270f6bae310d182516030f",
+      "locator": "B2, w=16, all integers n >= 3. 全高に及ぶ必要条件, steps 1–3, phase modulo 2."
+    },
+    {
+      "id": "fixed-w16",
+      "direction": "no",
+      "status": "verified",
+      "statement": "For fixed w = 16 and every integer n >= 3, item B2 asks for the admissible heights of the simple torus C_w x C_n under proper edge-colorings with at most six colors excluding bichromatic simple four-edge paths and four-cycles.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "01090958f5f0cd4393418983bfc254aa6ea6ebb799657ace929cc7f0cdcd9b15",
+      "entry": 64,
+      "source": "Graph, domain and hypotheses",
+      "object": "4c20b5bcdb3c48800fd45a010a08f36233818612",
+      "locator": "B2, fields model, indices, definitions and claims, specialized to w=16. Domain of the exclusion implication."
+    },
+    {
+      "id": "fixed-w16",
+      "direction": "no",
+      "status": "verified",
+      "statement": "For every integer n >= 3 not divisible by 2, the simple torus C_16 x C_n admits no star edge-coloring with at most six colors.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "6a67a8cbe76b58600b3a5d30556d9d31876a57b00873de8680e25d20b4d71b0a",
+      "entry": 65,
+      "source": "Five-column residue calculation",
+      "object": "a6fc2eb316be214ab8194a6c5d7f07f83b49857b",
+      "locator": "B2, w=16. covers.16.phase, literal vertices and forward arcs. Finite premise for the all-height argument in the accompanying report."
+    },
+    {
+      "id": "fixed-w17",
+      "direction": "yes",
+      "status": "verified",
+      "statement": "For every integer n >= 3 divisible by 12, the simple torus C_17 x C_n admits a star edge-coloring with at most six colors.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "97ecdd2484041f97720f878c5e1a87eceaf603e3ecc1123df73dabb42f9777f3",
+      "entry": 66,
+      "source": "Cycles of literal overlaps",
+      "object": "957a5bce68084e2dcb47123b6918151038a7ade2",
+      "locator": "C2, w=17, all integers n >= 3. 十分性　基本証人と反復, the 17-by-12 witness and its vertical covers."
+    },
+    {
+      "id": "fixed-w17",
+      "direction": "yes",
+      "status": "verified",
+      "statement": "For fixed w = 17 and every integer n >= 3, item C2 asks for the admissible heights of the simple torus C_w x C_n under proper edge-colorings with at most six colors excluding bichromatic simple four-edge paths and four-cycles.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "08da4d2b132f6aea67ac39ccf0d0b907e98ec6ecd75c97e7d158ce970c4a7eca",
+      "entry": 67,
+      "source": "Graph, domain and hypotheses",
+      "object": "3ccdbdfe5665d36e094a5f9b73d380e3e533f392",
+      "locator": "C2, fields model, indices, definitions and claims, specialized to w=17. Domain of the construction implication."
+    },
+    {
+      "id": "fixed-w17",
+      "direction": "yes",
+      "status": "verified",
+      "statement": "For every integer n >= 3 divisible by 12, the simple torus C_17 x C_n admits a star edge-coloring with at most six colors.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "3e9ff00f7d1fe0ad323b44382b1c0c2665345daac610af51aa53f267efcd5c43",
+      "entry": 68,
+      "source": "Cycles of literal overlaps",
+      "object": "17b78179cf2efcf6ba4e4bf5e6e9b0a429789932",
+      "locator": "C2, w=17. horizontal and vertical, twelve rows with both seams. Finite premise for the all-height argument in the accompanying report."
+    },
+    {
+      "id": "fixed-w17",
+      "direction": "no",
+      "status": "verified",
+      "statement": "For every integer n >= 3 not divisible by 12, the simple torus C_17 x C_n admits no star edge-coloring with at most six colors.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "97ecdd2484041f97720f878c5e1a87eceaf603e3ecc1123df73dabb42f9777f3",
+      "entry": 69,
+      "source": "Cycles of literal overlaps",
+      "object": "957a5bce68084e2dcb47123b6918151038a7ade2",
+      "locator": "C2, w=17, all integers n >= 3. 必要性　全彩色を覆う矩形の貼合せ, width 17, 12,240 cycles of length 12."
+    },
+    {
+      "id": "fixed-w17",
+      "direction": "no",
+      "status": "verified",
+      "statement": "For fixed w = 17 and every integer n >= 3, item C2 asks for the admissible heights of the simple torus C_w x C_n under proper edge-colorings with at most six colors excluding bichromatic simple four-edge paths and four-cycles.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "08da4d2b132f6aea67ac39ccf0d0b907e98ec6ecd75c97e7d158ce970c4a7eca",
+      "entry": 70,
+      "source": "Graph, domain and hypotheses",
+      "object": "3ccdbdfe5665d36e094a5f9b73d380e3e533f392",
+      "locator": "C2, fields model, indices, definitions and claims, specialized to w=17. Domain of the exclusion implication."
+    },
+    {
+      "id": "fixed-w17",
+      "direction": "no",
+      "status": "verified",
+      "statement": "For every integer n >= 3 not divisible by 12, the simple torus C_17 x C_n admits no star edge-coloring with at most six colors.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "db4e7a5c414948ec73bfe135776e763962510c1743cba996baeb005adead1621",
+      "entry": 71,
+      "source": "Cycles of literal overlaps",
+      "object": "902f27379c841761d7b2fc1fd8aee7fc3384b7de",
+      "locator": "C2, w=17. literal_periods.17, cycles_by_length. Finite premise for the all-height argument in the accompanying report."
+    },
+    {
+      "id": "fixed-w18",
+      "direction": "yes",
+      "status": "verified",
+      "statement": "For every integer n >= 3 divisible by 3 or by 4, the simple torus C_18 x C_n admits a star edge-coloring with at most six colors.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "0f6ceb175a6f0685a91069684bdab903b7352f7ca66cdfc87a0697abc8480bca",
+      "entry": 72,
+      "source": "Width-eighteen band calculation",
+      "object": "3c52fa47992cb94fc41ee673d2a9d0321a813f42",
+      "locator": "P, w=18, all integers n >= 3. 存在側, the 18-by-3 and 18-by-4 witnesses and vertical covers of each independently."
+    },
+    {
+      "id": "fixed-w18",
+      "direction": "yes",
+      "status": "verified",
+      "statement": "For fixed w = 18 and every integer n >= 3, item P asks for the admissible heights of the simple torus C_w x C_n under proper edge-colorings with at most six colors excluding bichromatic simple four-edge paths and four-cycles.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "653315b1222f82348152f3792ee0c91fcf7572e67f43013165f3835c4c417e25",
+      "entry": 73,
+      "source": "Graph, domain and hypotheses",
+      "object": "538a3661d7f89c64f09f466da8069e3328437106",
+      "locator": "P, fields model, indices, definitions and claims, specialized to w=18. Domain of the construction implication."
+    },
+    {
+      "id": "fixed-w18",
+      "direction": "yes",
+      "status": "verified",
+      "statement": "For every integer n >= 3 divisible by 3 or by 4, the simple torus C_18 x C_n admits a star edge-coloring with at most six colors.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "71d677050b9f841fb7ede6b29f2c6a622fb48aeba333652b7406f382fc0a9df4",
+      "entry": 74,
+      "source": "Width-eighteen band calculation",
+      "object": "96373f5e4055a85922bafe9d707e9a065a69ba1f",
+      "locator": "P, w=18. bases with (w,n)=(18,3),(18,4), rows H,V. Finite premise for the all-height argument in the accompanying report."
+    },
+    {
+      "id": "fixed-w18",
+      "direction": "no",
+      "status": "verified",
+      "statement": "For every integer n >= 3 divisible by neither 3 nor 4, the simple torus C_18 x C_n admits no star edge-coloring with at most six colors.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "0f6ceb175a6f0685a91069684bdab903b7352f7ca66cdfc87a0697abc8480bca",
+      "entry": 75,
+      "source": "Width-eighteen band calculation",
+      "object": "3c52fa47992cb94fc41ee673d2a9d0321a813f42",
+      "locator": "P, w=18, all integers n >= 3. 不存在側, assume both divisibilities fail, close the 9,842 bands horizontally and test literal vertical returns."
+    },
+    {
+      "id": "fixed-w18",
+      "direction": "no",
+      "status": "verified",
+      "statement": "For fixed w = 18 and every integer n >= 3, item P asks for the admissible heights of the simple torus C_w x C_n under proper edge-colorings with at most six colors excluding bichromatic simple four-edge paths and four-cycles.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "653315b1222f82348152f3792ee0c91fcf7572e67f43013165f3835c4c417e25",
+      "entry": 76,
+      "source": "Graph, domain and hypotheses",
+      "object": "538a3661d7f89c64f09f466da8069e3328437106",
+      "locator": "P, fields model, indices, definitions and claims, specialized to w=18. Domain of the exclusion implication."
+    },
+    {
+      "id": "fixed-w18",
+      "direction": "no",
+      "status": "verified",
+      "statement": "For every integer n >= 3 divisible by neither 3 nor 4, the simple torus C_18 x C_n admits no star edge-coloring with at most six colors.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "0ed84de29d3f2dc570c2b33eb5df2ecd63b6ec949ec028a641d1063156745c9d",
+      "entry": 77,
+      "source": "Width-eighteen band calculation",
+      "object": "59eaa357fc0b58327c3af3d760c970fb6e88eee4",
+      "locator": "P, w=18. phase_certificates, bands, vertices and normalized_self_loops. Finite premise for the all-height argument in the accompanying report."
+    },
+    {
+      "id": "fixed-w19",
+      "direction": "yes",
+      "status": "verified",
+      "statement": "For every integer n >= 3 in the empty set of admissible heights at width 19, the sufficient implication is vacuous. D1 excludes every height.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "5b4d758b765790fdc5ca57b920c415bc55968f8c73b9fc64c61a6b28eb436f65",
+      "entry": 78,
+      "source": "Width-19 five-row band obstruction",
+      "object": "6580719f3f0ec03f993f280d847723bf8e554a60",
+      "locator": "D1, w=19, all integers n >= 3. D1 opening table, empty admissible set, vacuous sufficient implication."
+    },
+    {
+      "id": "fixed-w19",
+      "direction": "yes",
+      "status": "verified",
+      "statement": "For fixed w = 19 and every integer n >= 3, item D1 asks for the admissible heights of the simple torus C_w x C_n under proper edge-colorings with at most six colors excluding bichromatic simple four-edge paths and four-cycles.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "7cdd29482d12c223754c4fb8a796b9964b8864d5eb0878ed031afd37244703c5",
+      "entry": 79,
+      "source": "Graph, domain and hypotheses",
+      "object": "1e90565ec41e8aca44837547a177654627872a7c",
+      "locator": "D1, fields model, indices, definitions and claims, specialized to w=19. Domain of the construction implication."
+    },
+    {
+      "id": "fixed-w19",
+      "direction": "no",
+      "status": "verified",
+      "statement": "For every integer n >= 3, the simple torus C_19 x C_n admits no star edge-coloring with at most six colors.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "5b4d758b765790fdc5ca57b920c415bc55968f8c73b9fc64c61a6b28eb436f65",
+      "entry": 80,
+      "source": "Width-19 five-row band obstruction",
+      "object": "6580719f3f0ec03f993f280d847723bf8e554a60",
+      "locator": "D1, w=19, all integers n >= 3. D1 の存在保存と完全被覆, the vertical graph on normalized four-row overlaps has no directed cycle."
+    },
+    {
+      "id": "fixed-w19",
+      "direction": "no",
+      "status": "verified",
+      "statement": "For fixed w = 19 and every integer n >= 3, item D1 asks for the admissible heights of the simple torus C_w x C_n under proper edge-colorings with at most six colors excluding bichromatic simple four-edge paths and four-cycles.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "7cdd29482d12c223754c4fb8a796b9964b8864d5eb0878ed031afd37244703c5",
+      "entry": 81,
+      "source": "Graph, domain and hypotheses",
+      "object": "1e90565ec41e8aca44837547a177654627872a7c",
+      "locator": "D1, fields model, indices, definitions and claims, specialized to w=19. Domain of the exclusion implication."
+    },
+    {
+      "id": "fixed-w19",
+      "direction": "no",
+      "status": "verified",
+      "statement": "For every integer n >= 3, the simple torus C_19 x C_n admits no star edge-coloring with at most six colors.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "6efe596c58907aa2d25ddf669ce86b4b1ed41a521c2c740564afb555325fed83",
+      "entry": 82,
+      "source": "Width-19 five-row band obstruction",
+      "object": "d863ec4e16b54ae91eae526c3c003c4c0dbe7c4e",
+      "locator": "D1, w=19. graph_check, all 39,140 vertices topologically removed. Finite premise for the all-height argument in the accompanying report."
+    }
+  ]
+}

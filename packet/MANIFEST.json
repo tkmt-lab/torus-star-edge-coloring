@@ -1,0 +1,144 @@
+{
+  "files": [
+    {
+      "path": "Apache-2.0.txt",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 516,
+      "sha256": "c9a9ab757eb45c23a73cdadad00c4d60693dd6b7c9247e5a38973d8abd0bb7b0"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 916,
+      "sha256": "bcf7cf68aa1752d739f380edaea028104e04e6420629a5c21a367534ddcb162e"
+    },
+    {
+      "path": "README.ja.md",
+      "bytes": 3647,
+      "sha256": "40c70c9e479ce55c6f4445003832f11b879d389b0aa2df5dbc95237a00b22cdf"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3513,
+      "sha256": "c774dc623cea3663aa45fd459296fb00fd98afcb333371da68061a33e5fe4a17"
+    },
+    {
+      "path": "REPRODUCE.md",
+      "bytes": 3993,
+      "sha256": "50baf938e98273a522b6e81f8167a5cd64fab62b7329397ca78aa017f1677d18"
+    },
+    {
+      "path": "VERIFY.md",
+      "bytes": 2073,
+      "sha256": "d11f95147c4a8b1ca5c18fdd00a2af238ba7a07c69f4c7e987af45e2ee9da17b"
+    },
+    {
+      "path": "claims.json",
+      "bytes": 144423,
+      "sha256": "768da03abd5a07a62ee043a569a8a6ef8594b18c1419975a7b780eb102150a97"
+    },
+    {
+      "path": "data.tex",
+      "bytes": 645,
+      "sha256": "3ac884798b9b506dca8f757c404ef69cf8c32fe5e8bbda1f29f34b527cd42a56"
+    },
+    {
+      "path": "fixed.tex",
+      "bytes": 12059,
+      "sha256": "a8d552251af6d7565563a1a84a6e6496fbeb3acd10160234963d0bde3b9b4fa6"
+    },
+    {
+      "path": "inputs/bounds.json",
+      "bytes": 3511,
+      "sha256": "b5ee510212d88da7ed1a76653ddfe8960cbc7eee96977c9bcd9a2482173074e9"
+    },
+    {
+      "path": "inputs/containment-13x12.txt",
+      "bytes": 336,
+      "sha256": "c2da55ff0cb1dd5ceeea75db13ba5f74ae7f4e5bb25ff9401bf3c952a8ae5bec"
+    },
+    {
+      "path": "inputs/fixed.json",
+      "bytes": 44886,
+      "sha256": "161c88edf9b1fe636291920c27e5ee2a7b3c716197c335862aa242969bb6ca25"
+    },
+    {
+      "path": "inputs/large.json",
+      "bytes": 15473,
+      "sha256": "7cea3f81ad413fe211ff422b474f07694bb8588966beb2d0afa0e388752cfed3"
+    },
+    {
+      "path": "inputs/nine-widths.json",
+      "bytes": 64664,
+      "sha256": "59280b861578f335ff6fcbb016ee29ed2b1dcf70fa80236d933ba0b2c7f35385"
+    },
+    {
+      "path": "inputs/row-transfers.tsv",
+      "bytes": 486,
+      "sha256": "ffaa1e406a6239f9ea5c7e26950ba66148812070725442d6031202307cc53456"
+    },
+    {
+      "path": "inputs/short-square.tsv",
+      "bytes": 2093,
+      "sha256": "7a0734284dc25dff860088135a0850fd5ac1296151da7781a25aac129afb9c2d"
+    },
+    {
+      "path": "inputs/short.json",
+      "bytes": 15784,
+      "sha256": "b7517cc418cb1419efbf0b03501adcdff9500052065055e9b928c5a855428bf8"
+    },
+    {
+      "path": "inputs/square-windows.tsv",
+      "bytes": 3456,
+      "sha256": "695e74cf80372aa34b9be6ad485cf1eebb906259a4dccfc11725085ab3ea9ea2"
+    },
+    {
+      "path": "large.tex",
+      "bytes": 15170,
+      "sha256": "ca508e474e540eab9ce26d85fd43539bc513d3562910bebb4d6ed0dfad877c18"
+    },
+    {
+      "path": "paper.pdf",
+      "bytes": 343057,
+      "sha256": "42b8b80a8b4a8a50d6069c8cc98e03ceacd89ab85dc8381bf53a8f557eaf88ae"
+    },
+    {
+      "path": "paper.tex",
+      "bytes": 8015,
+      "sha256": "4cedce13fdcd5d5cfd4e47a894b79a5714089efb96553338cec4b86c33085b3f"
+    },
+    {
+      "path": "reproduce.py",
+      "bytes": 18137,
+      "sha256": "b30c8393e67e6e31f385e18efcb6c7ab338c0dfd6d6cca307d26422274443391"
+    },
+    {
+      "path": "residues.tex",
+      "bytes": 966,
+      "sha256": "b09439ac19fb99c059b8cc652d1e58e60c1cbdcc24349de76243b5f6880c464a"
+    },
+    {
+      "path": "results.json",
+      "bytes": 2367,
+      "sha256": "0c6e687b1f76b83f3fe5f5a9248cfe624a55195d0d1cc414b4f77ea63b017a5e"
+    },
+    {
+      "path": "short.tex",
+      "bytes": 6008,
+      "sha256": "5ac1b69968920ecdb5bf914bcb99ae160722e68bbee68c4415a2726201c9dd15"
+    },
+    {
+      "path": "source-index.tex",
+      "bytes": 1028,
+      "sha256": "d3a4e4c0c28856592ce9d203473845278dbd335891c3ff7018d6a4f2405b7431"
+    },
+    {
+      "path": "verify_manifest.py",
+      "bytes": 5979,
+      "sha256": "7cafa2fbaf51785178b55ffcd1aa3b83617d0ef6816242084170d53f2cba183c"
+    }
+  ]
+}

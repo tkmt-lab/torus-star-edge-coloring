@@ -1,0 +1,105 @@
+\section{Six short widths}
+
+Throughout this section \(n\) ranges over all integers at least three.
+Write \(S(w,n)\) for the existence of a star edge-coloring of \(T(w,n)\)
+with at most six colors. The coordinate exchange \(\tau(x,y)=(y,x)\)
+takes \(H(x,y)\) to \(V(y,x)\) and \(V(x,y)\) to \(H(y,x)\), including
+the seam edges. Thus \(S(w,n)\) and \(S(n,w)\) are equivalent.
+The theorem numbers and printed pages below refer to Holub, Lu\v{z}ar,
+Mihalikov\'a, Mockov\v{c}iakov\'a and Sot\'ak,
+\emph{Star Edge-Coloring of Square Grids}, arXiv:2005.02864v2.
+
+\paragraph{Widths three and six (\texttt{short-w3}, \texttt{short-w6}).}
+Theorem~5 (p.~7), with first factor \(C_3\) and second factor \(C_n\),
+implies that \(S(3,n)\) requires \(3\mid n\). For the converse,
+Corollary~3 (p.~8) colors \(T(3a,3b)\) for all positive integers
+\(a,b\). Take \((a,b)=(1,n/3)\) when \(3\mid n\): this repeats the
+\(3\times3\) coloring of Fig.~1(a) (p.~15) vertically. The same corollary
+with \((a,b)=(2,n/3)\) colors \(T(6,n)\).
+When \(4\mid n\), Theorem~6 (p.~8) colors \(T(4a,2b)\) for
+\(a\ge1,b\ge2\). Taking \((a,b)=(n/4,3)\) gives \(T(n,6)\),
+which we transpose. Conversely, Theorem~9 (p.~9) at \((6,n)\)
+requires \(3\mid n\) or \(4\mid n\) for a six-coloring.
+Together these implications give the exact sets of heights at both widths.
+
+\paragraph{Widths five and seven (\texttt{short-w5}, \texttt{short-w7}).}
+Theorem~8 (p.~8) gives index seven on \(C_5\square C_n\) for every
+\(n\ge3\). Theorem~10 (p.~9) gives the same result with \(C_7\)
+as the first factor. Thus each width has an empty set of feasible heights.
+
+\paragraph{Width eleven (\texttt{short-w11}).}
+Obstruction A excludes six colors on \(C_{11}\square P_9\), with a horizontal cycle and nine
+free-ended rows (nine-row cylinder obstruction, ledger entry~10). Suppose \(S(11,n)\) and put \(k=\lceil9/n\rceil\).
+Pull the coloring back from \(T(11,n)\) to \(T(11,kn)\) by
+\(\pi(x,y)=(x,y\bmod n)\). This is periodic repetition in the second
+factor (Lemma~1, pp.~3--4, with \(m=n\) and \(H=C_{11}\) after
+exchanging factors when \(k\ge2\)). For \(k=1\) the map is the identity.
+
+The four incident edges map bijectively to the four incident edges at
+the image vertex, so the pullback is proper. A forbidden path or cycle
+upstairs would project to a walk of four edges with alternating colors.
+Vertices one step apart in its image are distinct since the graph is
+simple. A repetition after two steps would traverse the same edge with
+two different colors. A repetition after three steps would form a
+triangle whose first and third edges meet and have the same color.
+Hence the image is a simple four-edge path or a four-cycle, in either
+case forbidden downstairs. In particular, four vertical steps project
+to rows \(0,1,2,0,1\) at \(n=3\), where the triangle rules out
+alternation, and to \(0,1,2,3,0\) at \(n=4\), where the axial
+four-cycle is itself tested.
+
+Now \(kn\ge9\). Retain the 99 horizontal edges in rows \(0,\ldots,8\)
+and the 88 vertical edges between consecutive retained rows. This gives
+\(C_{11}\square P_9\). Every incident pair, simple four-edge path and
+four-cycle of this subgraph occurs upstairs, so restriction preserves
+the star condition. Observation~1 (p.~3) gives the comparison with the
+cylinder of the same height; taking its first nine rows is a further
+subgraph restriction. For \(n=3,4\) the cover
+heights are \(9,12\), respectively. Even at \(kn=9\) we discard the
+edges from row 8 to row 0. For \(n\ge9\) the same cut takes place in
+the original torus. This contradicts A for every \(n\ge3\).
+
+\paragraph{Width twelve (\texttt{short-w12}).}
+For \(3\mid n\), Corollary~3 with \((a,b)=(n/3,4)\) colors \(T(n,12)\);
+transpose to obtain \(T(12,n)\). For even \(n\), Theorem~6 with
+\((a,b)=(3,n/2)\) applies directly since \(n/2\ge2\).
+For \(3\le n\le19\), the first construction gives heights
+\(3,6,9,12,15,18\); the second adds \(4,8,10,14,16\).
+At height 18 both constructions apply, with arguments \((6,4)\)
+and \((3,9)\), respectively.
+
+For the two remaining positive cases, use the $13\times12$ containment
+witness (ledger entry~14). It colors \(T(13,12)\),
+so transposition gives height 13. In each row keep the first four
+vertical edge colors, the first three horizontal edge colors and the
+last horizontal edge color of the width-13 torus to close the short
+row. These data give the contained coloring of \(T(4,12)\) verified
+with the same witness. Lemma~2 (p.~4) therefore applies with
+\(H=C_{12}\), short width 4 and outer width 13. One copy of each,
+joined along their matching seam colors, gives \(T(4+13,12)\).
+Transposition gives \(S(12,17)\).
+
+For the exclusions, specialize Theorems~8 and~10 and
+\texttt{short-w11} to second circumference 12, then transpose.
+This excludes \(n=5,7,11\). The width-19 five-row band obstruction
+(D1, ledger entry~17) excludes \(T(19,t)\) for
+every \(t\ge3\): a coloring would give a closed walk of length \(t\)
+in the acyclic graph of overlapping five-row bands. Take \(t=12\)
+and transpose to exclude height 19.
+
+Finally, for any \(n\ge20\), apply the periodic upper bound (Lean declaration \texttt{upper\_ge20}, entry~18)
+at width \(n\) with the proof of \(20\le n\). Its first conjunct
+gives a six-coloring of \(T(n,12)\); its second concerns cylinders.
+Transposing the first gives \(S(12,n)\) for every such \(n\).
+Height 20 also follows from Theorem~6 with \((3,10)\);
+23 is the first height at least 20 divisible by neither two nor three.
+Consequently the feasible heights at width twelve are precisely
+\(\{n\in\mathbb Z:n\ge3\}\setminus\{5,7,11,19\}\).
+
+\paragraph{The index at these widths.}
+Deleting the \(w\) edges \(V(x,n-1)\) leaves \(C_w\square P_n\).
+Corollary~2 (p.~7) gives this cylinder index at least six for
+\(w,n\ge3\), so restriction gives the same lower bound on the torus.
+Theorem~11 (p.~10) applied to \((\min(w,n),\max(w,n))\) gives the
+upper bound seven. Thus every feasible height in these six rows has
+index six and every excluded height has index seven.

@@ -1,0 +1,59 @@
+{
+  "section_inputs_sha256": {
+    "inputs/bounds.json": "b5ee510212d88da7ed1a76653ddfe8960cbc7eee96977c9bcd9a2482173074e9",
+    "inputs/containment-13x12.txt": "c2da55ff0cb1dd5ceeea75db13ba5f74ae7f4e5bb25ff9401bf3c952a8ae5bec",
+    "inputs/fixed.json": "161c88edf9b1fe636291920c27e5ee2a7b3c716197c335862aa242969bb6ca25",
+    "inputs/large.json": "7cea3f81ad413fe211ff422b474f07694bb8588966beb2d0afa0e388752cfed3",
+    "inputs/nine-widths.json": "59280b861578f335ff6fcbb016ee29ed2b1dcf70fa80236d933ba0b2c7f35385",
+    "inputs/row-transfers.tsv": "ffaa1e406a6239f9ea5c7e26950ba66148812070725442d6031202307cc53456",
+    "inputs/short-square.tsv": "7a0734284dc25dff860088135a0850fd5ac1296151da7781a25aac129afb9c2d",
+    "inputs/short.json": "b7517cc418cb1419efbf0b03501adcdff9500052065055e9b928c5a855428bf8",
+    "inputs/square-windows.tsv": "695e74cf80372aa34b9be6ad485cf1eebb906259a4dccfc11725085ab3ea9ea2",
+    "paper.tex": "4cedce13fdcd5d5cfd4e47a894b79a5714089efb96553338cec4b86c33085b3f",
+    "short.tex": "5ac1b69968920ecdb5bf914bcb99ae160722e68bbee68c4415a2726201c9dd15",
+    "fixed.tex": "a8d552251af6d7565563a1a84a6e6496fbeb3acd10160234963d0bde3b9b4fa6",
+    "large.tex": "ca508e474e540eab9ce26d85fd43539bc513d3562910bebb4d6ed0dfad877c18"
+  },
+  "checks": {
+    "short_ordered_cells": 289,
+    "short_yes": 83,
+    "archived_square_disagreements": 0,
+    "short_no": 206,
+    "transpose_disagreements": 0,
+    "boundary_index": {
+      "12x19": 7,
+      "12x20": 6,
+      "18x22": 7,
+      "18x24": 6,
+      "19x24": 7,
+      "20x24": 6,
+      "19x19": 7,
+      "19x20": 7,
+      "20x20": 6
+    },
+    "large_yes": 48,
+    "large_no": 96,
+    "large_Q_Q2_formula_disagreements": 0
+  },
+  "legacy": {
+    "widths": 9,
+    "manifest_files": 120,
+    "evidence_rows": 270,
+    "distinct_blobs": 142,
+    "archive_members": 6,
+    "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+    "sha256": "e5d7e8875d8206f9a54e378f2cd32e5bb2b4c6aa0aa609cc7938e171886cb57b",
+    "object": "f01001f739e6224a670437bd1cfd42b3a09f3848"
+  },
+  "pdf": {
+    "engine": "pdfTeX 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian)",
+    "printed_rules": 17,
+    "printed_residue_cells": 144,
+    "proof_ids": 21,
+    "source_entries": 105,
+    "passes": 2,
+    "pages": 12,
+    "bytes": 343057,
+    "sha256": "42b8b80a8b4a8a50d6069c8cc98e03ceacd89ab85dc8381bf53a8f557eaf88ae"
+  }
+}

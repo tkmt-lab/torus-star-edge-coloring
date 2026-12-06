@@ -1,0 +1,48 @@
+name: Reproduce the packet
+on: [push, pull_request, workflow_dispatch]
+
+permissions:
+  contents: read
+
+# The commands of packet/VERIFY.md. Byte-identical typesetting needs the Debian 13
+# pdfTeX 1.40.26, Latin Modern fonts and Poppler named in packet/REPRODUCE.md.
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    container: debian:13
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: ['-B', '-OB']
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - name: Install tools
+        run: |
+          apt-get update
+          apt-get install -y --no-install-recommends git ca-certificates coreutils python3 texlive-base texlive-latex-base texlive-latex-recommended texlive-fonts-recommended lmodern poppler-utils
+          kpsewhich accsupp.sty || apt-get install -y --no-install-recommends texlive-latex-extra
+          kpsewhich accsupp.sty
+          pdflatex --version | head -n 1
+          pdftotext -v 2>&1 | head -n 1
+      - uses: actions/checkout@v4
+      - name: Inventory, finite checks, tables and PDF (packet/VERIFY.md)
+        working-directory: packet
+        shell: bash
+        run: |
+          set -eu
+          python3 ${{ matrix.mode }} verify_manifest.py
+          work=$(mktemp -d)
+          python3 ${{ matrix.mode }} reproduce.py "$work/rebuilt"
+          python3 ${{ matrix.mode }} "$work/rebuilt/verify_manifest.py"
+          cmp paper.pdf "$work/rebuilt/paper.pdf"
+          cmp data.tex "$work/rebuilt/data.tex"
+          cmp residues.tex "$work/rebuilt/residues.tex"
+          cmp source-index.tex "$work/rebuilt/source-index.tex"
+          cmp claims.json "$work/rebuilt/claims.json"
+          cmp MANIFEST.json "$work/rebuilt/MANIFEST.json"
+      - name: Require a clean checkout
+        run: |
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
+          test -z "$(git status --porcelain --untracked-files=all)"

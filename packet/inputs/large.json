@@ -1,0 +1,451 @@
+{
+  "rules": [
+    {
+      "id": "large-q",
+      "kind": "large12",
+      "min": 20,
+      "values": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          0,
+          11
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          4,
+          10
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          9,
+          0
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          10,
+          0
+        ],
+        [
+          10,
+          4
+        ],
+        [
+          10,
+          8
+        ],
+        [
+          11,
+          0
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "large-q",
+      "direction": "yes",
+      "status": "verified",
+      "statement": "For all integers w,n >= 20, T(w,n) has a star edge-coloring with at most six colors whenever both lengths are multiples of three, both are even with one divisible by four, or one is divisible by twelve.",
+      "commit": "36b06a7c90c90275e97f7e65c61f2f4c6fdcd539",
+      "sha256": "784037dba8d8a0473a32324e2dd7e708f935eba2124fcd9d3067db91cfcab81e",
+      "entry": 83,
+      "source": "Square-window derivation",
+      "object": "586ce07dca049bc5c84ca0b7819e5f7ae902fa65",
+      "locator": "Q, sections 分類 and 存在する寸法で物理辺を作る. Widths 3, 4 and 12, all 30 ordered block contacts and the coverage of all allowable heights."
+    },
+    {
+      "id": "large-q",
+      "direction": "no",
+      "status": "verified",
+      "statement": "For all integers w,n >= 20 outside the union of these three families (both multiples of three, both even with one divisible by four, or one divisible by twelve), T(w,n) has no star edge-coloring with at most six colors.",
+      "commit": "36b06a7c90c90275e97f7e65c61f2f4c6fdcd539",
+      "sha256": "784037dba8d8a0473a32324e2dd7e708f935eba2124fcd9d3067db91cfcab81e",
+      "entry": 84,
+      "source": "Square-window derivation",
+      "object": "586ce07dca049bc5c84ca0b7819e5f7ae902fa65",
+      "locator": "Q, 排除の共通部分 and cases N1 and N2. Actual displacement order, color transport, integer potentials and column masks on every translate."
+    },
+    {
+      "id": "large-q",
+      "direction": "yes",
+      "status": "verified",
+      "statement": "For w,n >= 20 each permissible residue family has a cyclic construction with physically checked block seams.",
+      "commit": "36b06a7c90c90275e97f7e65c61f2f4c6fdcd539",
+      "sha256": "fe4c555359120ae21454c8b1800af3558ea07982306dd9cbb4027051dbc338c1",
+      "entry": 85,
+      "source": "Square-window derivation",
+      "object": "999d0747bb8b81d78a103ea34d7276e3a8c5e5bb",
+      "locator": "Physical block checks and terminal gcd12 rows in the square-window calculation."
+    },
+    {
+      "id": "large-q",
+      "direction": "no",
+      "status": "verified",
+      "statement": "For all N1 and N2 dimensions w,n >= 20 the necessary periodic windows in the final catalogs are empty.",
+      "commit": "36b06a7c90c90275e97f7e65c61f2f4c6fdcd539",
+      "sha256": "fe4c555359120ae21454c8b1800af3558ea07982306dd9cbb4027051dbc338c1",
+      "entry": 86,
+      "source": "Square-window derivation",
+      "object": "999d0747bb8b81d78a103ea34d7276e3a8c5e5bb",
+      "locator": "N1 EXCLUDED, the four shear catalogs, N2 EXCLUDED and PASS."
+    },
+    {
+      "id": "large-q",
+      "direction": "yes",
+      "status": "verified",
+      "statement": "For all integers w,n >= 20, T(w,n) has a star edge-coloring with at most six colors whenever both lengths are multiples of three, both are even with one divisible by four, or one is divisible by twelve.",
+      "commit": "2a6705b925d6da5ae5b693e0a76f695573819652",
+      "sha256": "fdf4417e5386b112cc38b6236427675ad48f15d8872c467b7b4a50a6b2a931c1",
+      "entry": 87,
+      "source": "Row-transfer derivation",
+      "object": "4c86c59fe00fe7336421eb2028f3ca867ddb8cd4",
+      "locator": "Q2, 構成とその延長. Period-three formula and height-4 or height-12 base/insert checks for q=0,1,2, then cyclic repetition."
+    },
+    {
+      "id": "large-q",
+      "direction": "no",
+      "status": "verified",
+      "statement": "For all integers w,n >= 20 outside the union of these three families (both multiples of three, both even with one divisible by four, or one divisible by twelve), T(w,n) has no star edge-coloring with at most six colors.",
+      "commit": "2a6705b925d6da5ae5b693e0a76f695573819652",
+      "sha256": "fdf4417e5386b112cc38b6236427675ad48f15d8872c467b7b4a50a6b2a931c1",
+      "entry": 88,
+      "source": "Row-transfer derivation",
+      "object": "4c86c59fe00fe7336421eb2028f3ca867ddb8cd4",
+      "locator": "Q2, 排除する寸法を二組に帰着する through 行を二列ずつずらした座標での排除. Independent axis multiples, row transfer and literal-color bipartiteness."
+    },
+    {
+      "id": "large-q",
+      "direction": "no",
+      "status": "verified",
+      "statement": "For circumferences congruent to (2,6) modulo 12 no window survives. For circumferences congruent to (3,4) both physical axes must have even length, contradicting the odd one.",
+      "commit": "2a6705b925d6da5ae5b693e0a76f695573819652",
+      "sha256": "22e01714371f45842d2ec41fcfa1871d09db7eb63ab1037cfdbd2c7dd86d3f7a",
+      "entry": 89,
+      "source": "Row-transfer derivation",
+      "object": "3b30c94a36d9d08682beecda47f0e74c967c67e1",
+      "locator": "Row-transfer output archive: data/ex26 and data/orientation-{0,1}-end, with the two physical directions in each bipartite check."
+    },
+    {
+      "id": "large-q",
+      "direction": "yes",
+      "status": "verified",
+      "statement": "For dimensions w,n >= 20 the Q table assigns a constructive family to 48 ordered pairs modulo 12. The physical checks in the saved rows are at the listed representatives.",
+      "commit": "36b06a7c90c90275e97f7e65c61f2f4c6fdcd539",
+      "sha256": "695e74cf80372aa34b9be6ad485cf1eebb906259a4dccfc11725085ab3ea9ea2",
+      "entry": 90,
+      "source": "Square-window derivation",
+      "object": "a26c7c76fb75de6385c5f817f66bf54f912f21a4",
+      "locator": "144 ordered rows keyed by w_mod12,n_mod12. C3/C4/C12 give the certified construction, with three physical checks at each representative."
+    },
+    {
+      "id": "large-q",
+      "direction": "no",
+      "status": "verified",
+      "statement": "For dimensions w,n >= 20 the Q table assigns N1 or N2 to each of the 96 excluded ordered pairs modulo 12.",
+      "commit": "36b06a7c90c90275e97f7e65c61f2f4c6fdcd539",
+      "sha256": "695e74cf80372aa34b9be6ad485cf1eebb906259a4dccfc11725085ab3ea9ea2",
+      "entry": 91,
+      "source": "Square-window derivation",
+      "object": "a26c7c76fb75de6385c5f817f66bf54f912f21a4",
+      "locator": "N1 and N2 proof column. Dots denote inapplicable witness checks. See the square-window exclusion (entry 84)."
+    },
+    {
+      "id": "large-q",
+      "direction": "yes",
+      "status": "verified",
+      "statement": "For w,n >= 20, twenty ordered gcd cells admit constructions, indexed by (gcd(w,12),gcd(n,12)).",
+      "commit": "2a6705b925d6da5ae5b693e0a76f695573819652",
+      "sha256": "ffaa1e406a6239f9ea5c7e26950ba66148812070725442d6031202307cc53456",
+      "entry": 92,
+      "source": "Row-transfer derivation",
+      "object": "40cc10cc2c3d5485c6e5bdadedb43e818b1a361c",
+      "locator": "All rows marked three, four or twelve."
+    },
+    {
+      "id": "large-q",
+      "direction": "no",
+      "status": "verified",
+      "statement": "For w,n >= 20, sixteen ordered gcd cells are excluded, indexed by (gcd(w,12),gcd(n,12)).",
+      "commit": "2a6705b925d6da5ae5b693e0a76f695573819652",
+      "sha256": "ffaa1e406a6239f9ea5c7e26950ba66148812070725442d6031202307cc53456",
+      "entry": 93,
+      "source": "Row-transfer derivation",
+      "object": "40cc10cc2c3d5485c6e5bdadedb43e818b1a361c",
+      "locator": "All rows marked exclude-2-6 or exclude-3-4."
+    },
+    {
+      "id": "large-q",
+      "direction": "no",
+      "status": "verified",
+      "statement": "The common problem asks for a classification for all unbounded integer circumferences w,n >= 20 under the physical star-edge constraints and gives neither the partition nor its entries.",
+      "commit": "a6404817b102f72595afc558400f488b9b770459",
+      "sha256": "c42ffab06f961bf7db06d9a8ed22101d5bcd97e0b6adc3f11dd57a8e1777ef9f",
+      "entry": 94,
+      "source": "Graph, domain and hypotheses",
+      "object": "02d6004a74015beb8f322b6d14374a17f491434c",
+      "locator": "Common input for both directions, fields model, indices, definitions, claims. This record specifies the hypotheses."
+    },
+    {
+      "id": "large-q",
+      "direction": "no",
+      "status": "verified",
+      "statement": "For all w,n >= 20, Q was derived independently by one author from the common problem statement, without a subsequent file comparison.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "b195bf10287f2f454b3bcde6e21115783c8d0a748ce89a55ffc4996b22c235f7",
+      "entry": 95,
+      "source": "Square-window derivation",
+      "object": "6ee3fab43180f563d17a7b9f1d66166cbecd2c95",
+      "locator": "Square-window proof, independence and scope of comparison."
+    },
+    {
+      "id": "large-q",
+      "direction": "no",
+      "status": "verified",
+      "statement": "For all w,n >= 20, Q2 was derived independently by one author from the common problem statement, without a subsequent file comparison.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "af7623f06cacbf8f29b837921eb4cd7c5a0da610009ce2ab2675d194df6f9e9e",
+      "entry": 96,
+      "source": "Row-transfer derivation",
+      "object": "63520710b38b8809d70dd330a35d4f48b11316e6",
+      "locator": "Row-transfer proof, independence and scope of comparison."
+    },
+    {
+      "id": "large-c3",
+      "direction": "consequence",
+      "status": "published",
+      "statement": "Conjecture 3 asks whether there exists a threshold L such that for every pair of integers w,n >= L the star chromatic index of T(w,n) equals six.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "52cd26d3f4c171ad8581d955d0e941efe2a3eed07864418b27323ea8dad3884f",
+      "entry": 97,
+      "source": "Edition and literature record",
+      "object": "c67d02c0c82af49d2845f0d3444867f9c8369ff9",
+      "locator": "Holub et al. v2, Conjecture 3, p. 13. One L for every pair of integers m,n >= L.",
+      "original_paper": {
+        "url": "https://arxiv.org/pdf/2005.02864v2",
+        "retrieved_utc": "2026-11-29",
+        "sha256": "44a719acc46ef3eb9df072394e26f595f6d7c96f38facfcce3778f2f38a24b40",
+        "locator": "Conjecture 3, p. 13"
+      }
+    },
+    {
+      "id": "large-c3",
+      "direction": "consequence",
+      "status": "published",
+      "statement": "For the cited version of Conjecture 3, the locally recorded PDF of arXiv:2005.02864v2 is identified by SHA-256 44a719acc46ef3eb9df072394e26f595f6d7c96f38facfcce3778f2f38a24b40.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "2d925bb18ffd3a10637d3bd98fbad3bc15a0d8756508746cb54a15be2ba02ce2",
+      "entry": 98,
+      "source": "Edition and literature record",
+      "object": "8d1b9ce456d1d3ffa8f10c53df455f07735d90c2",
+      "locator": "Edition inventory, record for the v2 PDF. The downloaded PDF matches its SHA-256.",
+      "original_paper": {
+        "url": "https://arxiv.org/pdf/2005.02864v2",
+        "retrieved_utc": "2026-11-29",
+        "sha256": "44a719acc46ef3eb9df072394e26f595f6d7c96f38facfcce3778f2f38a24b40",
+        "locator": "Edition imprint, p. 1"
+      }
+    },
+    {
+      "id": "large-c3",
+      "direction": "consequence",
+      "status": "corollary",
+      "statement": "For every threshold L and every integer k >= 2 with t=12k+1 > L, T(t,t) admits no six-color star edge-coloring.",
+      "commit": "36b06a7c90c90275e97f7e65c61f2f4c6fdcd539",
+      "sha256": "784037dba8d8a0473a32324e2dd7e708f935eba2124fcd9d3067db91cfcab81e",
+      "entry": 99,
+      "source": "Square-window derivation",
+      "object": "586ce07dca049bc5c84ca0b7819e5f7ae902fa65",
+      "locator": "分類 and N1, evaluated at (t,t) congruent to (1,1)."
+    },
+    {
+      "id": "large-c3",
+      "direction": "consequence",
+      "status": "corollary",
+      "statement": "For every integer k >= 2, the Q2 cell (1,1) excludes six colors at w=n=12k+1.",
+      "commit": "2a6705b925d6da5ae5b693e0a76f695573819652",
+      "sha256": "ffaa1e406a6239f9ea5c7e26950ba66148812070725442d6031202307cc53456",
+      "entry": 100,
+      "source": "Row-transfer derivation",
+      "object": "40cc10cc2c3d5485c6e5bdadedb43e818b1a361c",
+      "locator": "gcd_w_12=gcd_n_12=1, exclude-2-6. See the row-transfer exclusion (entry 88)."
+    },
+    {
+      "id": "large-c3",
+      "direction": "consequence",
+      "status": "corollary",
+      "statement": "For every integer k >= 2, T(12k+1,12k+1) has star chromatic index seven. Infinitely many such squares exceed each proposed threshold.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "52cd26d3f4c171ad8581d955d0e941efe2a3eed07864418b27323ea8dad3884f",
+      "entry": 101,
+      "source": "Edition and literature record",
+      "object": "c67d02c0c82af49d2845f0d3444867f9c8369ff9",
+      "locator": "Combine large-q (exclusion) with Holub et al. v2, Theorem 11, p. 10, m=n=12k+1. Corollary 2, p. 7, supplies the separate general cylinder lower bound. Local record 同値と量化.",
+      "original_paper": {
+        "url": "https://arxiv.org/pdf/2005.02864v2",
+        "retrieved_utc": "2026-11-29",
+        "sha256": "44a719acc46ef3eb9df072394e26f595f6d7c96f38facfcce3778f2f38a24b40",
+        "locator": "Theorem 11, p. 10 and Corollary 2, p. 7"
+      }
+    }
+  ]
+}

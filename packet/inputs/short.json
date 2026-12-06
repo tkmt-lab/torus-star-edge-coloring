@@ -1,0 +1,370 @@
+{
+  "rules": [
+    {
+      "id": "short-w3",
+      "width": 3,
+      "kind": "multiples",
+      "values": [
+        3
+      ]
+    },
+    {
+      "id": "short-w5",
+      "width": 5,
+      "kind": "multiples",
+      "values": []
+    },
+    {
+      "id": "short-w6",
+      "width": 6,
+      "kind": "multiples",
+      "values": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "short-w7",
+      "width": 7,
+      "kind": "multiples",
+      "values": []
+    },
+    {
+      "id": "short-w11",
+      "width": 11,
+      "kind": "multiples",
+      "values": []
+    },
+    {
+      "id": "short-w12",
+      "width": 12,
+      "kind": "except",
+      "values": [
+        5,
+        7,
+        11,
+        19
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "short-w3",
+      "direction": "no",
+      "status": "published",
+      "statement": "For all integers n >= 3 such that 3 does not divide n, T(3,n) admits no star edge-coloring with at most six colors.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "5ec233f01c58e3593dcaa2cb20ce1c89a4779847f1e62d9b40af7da2c7c2c0d3",
+      "entry": 1,
+      "source": "Width-three and six implications",
+      "object": "e6bec66b1f2e10b554020c92996ce4f6cf425d90",
+      "locator": "Holub et al., arXiv:2005.02864v2, Theorem 5, p. 7. Necessity at first circumference 3, second n.",
+      "original_paper": {
+        "url": "https://arxiv.org/pdf/2005.02864v2",
+        "retrieved_utc": "2026-11-29",
+        "sha256": "44a719acc46ef3eb9df072394e26f595f6d7c96f38facfcce3778f2f38a24b40",
+        "locator": "Theorem 5, p. 7"
+      }
+    },
+    {
+      "id": "short-w3",
+      "direction": "yes",
+      "status": "published",
+      "statement": "For each positive integer b, T(3,3b) admits a star edge-coloring with six colors.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "5ec233f01c58e3593dcaa2cb20ce1c89a4779847f1e62d9b40af7da2c7c2c0d3",
+      "entry": 2,
+      "source": "Width-three and six implications",
+      "object": "e6bec66b1f2e10b554020c92996ce4f6cf425d90",
+      "locator": "Holub et al. v2, Corollary 3, p. 8, (a,b)=(1,n/3), repeating Fig. 1(a), p. 15.",
+      "original_paper": {
+        "url": "https://arxiv.org/pdf/2005.02864v2",
+        "retrieved_utc": "2026-11-29",
+        "sha256": "44a719acc46ef3eb9df072394e26f595f6d7c96f38facfcce3778f2f38a24b40",
+        "locator": "Corollary 3, p. 8 and Figure 1(a), p. 15"
+      }
+    },
+    {
+      "id": "short-w6",
+      "direction": "no",
+      "status": "published",
+      "statement": "For all integers n >= 3 such that neither 3 nor 4 divides n, T(6,n) admits no star edge-coloring with at most six colors.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "5ec233f01c58e3593dcaa2cb20ce1c89a4779847f1e62d9b40af7da2c7c2c0d3",
+      "entry": 3,
+      "source": "Width-three and six implications",
+      "object": "e6bec66b1f2e10b554020c92996ce4f6cf425d90",
+      "locator": "Holub et al., arXiv:2005.02864v2, Theorem 9, p. 9. Necessity at first circumference 6, second n.",
+      "original_paper": {
+        "url": "https://arxiv.org/pdf/2005.02864v2",
+        "retrieved_utc": "2026-11-29",
+        "sha256": "44a719acc46ef3eb9df072394e26f595f6d7c96f38facfcce3778f2f38a24b40",
+        "locator": "Theorem 9, p. 9"
+      }
+    },
+    {
+      "id": "short-w6",
+      "direction": "yes",
+      "status": "published",
+      "statement": "For each positive integer b, T(6,3b) admits a star edge-coloring with six colors.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "5ec233f01c58e3593dcaa2cb20ce1c89a4779847f1e62d9b40af7da2c7c2c0d3",
+      "entry": 4,
+      "source": "Width-three and six implications",
+      "object": "e6bec66b1f2e10b554020c92996ce4f6cf425d90",
+      "locator": "Holub et al. v2, Corollary 3, p. 8, (a,b)=(2,n/3), repeating Fig. 1(a), p. 15.",
+      "original_paper": {
+        "url": "https://arxiv.org/pdf/2005.02864v2",
+        "retrieved_utc": "2026-11-29",
+        "sha256": "44a719acc46ef3eb9df072394e26f595f6d7c96f38facfcce3778f2f38a24b40",
+        "locator": "Corollary 3, p. 8 and Figure 1(a), p. 15"
+      }
+    },
+    {
+      "id": "short-w6",
+      "direction": "yes",
+      "status": "published",
+      "statement": "For every positive integer a, T(6,4a) is star edge-colorable with six colors.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "52cd26d3f4c171ad8581d955d0e941efe2a3eed07864418b27323ea8dad3884f",
+      "entry": 5,
+      "source": "Edition and literature record",
+      "object": "c67d02c0c82af49d2845f0d3444867f9c8369ff9",
+      "locator": "Holub et al. v2, Theorem 6, p. 8, (a,b)=(n/4,3) gives T(n,6), then swap factors. See the quantifiers for T(4a,2b).",
+      "original_paper": {
+        "url": "https://arxiv.org/pdf/2005.02864v2",
+        "retrieved_utc": "2026-11-29",
+        "sha256": "44a719acc46ef3eb9df072394e26f595f6d7c96f38facfcce3778f2f38a24b40",
+        "locator": "Theorem 6, p. 8"
+      }
+    },
+    {
+      "id": "short-w5",
+      "direction": "no",
+      "status": "published",
+      "statement": "For every integer t >= 3 the index of T(5,t) is seven.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "c9aff540e792b98f1c39fb54494a43fac7b8d5546dad5ca44b5fd71540dc01e2",
+      "entry": 6,
+      "source": "Width-five, seven and eleven implications",
+      "object": "ef3204c65d9247ac3b05122858645f2db2fb43e8",
+      "locator": "Holub et al. v2, Theorem 8, p. 8, first circumference 5, second t.",
+      "original_paper": {
+        "url": "https://arxiv.org/pdf/2005.02864v2",
+        "retrieved_utc": "2026-11-29",
+        "sha256": "44a719acc46ef3eb9df072394e26f595f6d7c96f38facfcce3778f2f38a24b40",
+        "locator": "Theorem 8, p. 8"
+      }
+    },
+    {
+      "id": "short-w12",
+      "direction": "no",
+      "status": "published",
+      "statement": "At height 5, T(12,5) has index seven.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "c9aff540e792b98f1c39fb54494a43fac7b8d5546dad5ca44b5fd71540dc01e2",
+      "entry": 7,
+      "source": "Width-five, seven and eleven implications",
+      "object": "ef3204c65d9247ac3b05122858645f2db2fb43e8",
+      "locator": "Holub et al. v2, Theorem 8, p. 8, (5,12), followed by coordinate exchange.",
+      "original_paper": {
+        "url": "https://arxiv.org/pdf/2005.02864v2",
+        "retrieved_utc": "2026-11-29",
+        "sha256": "44a719acc46ef3eb9df072394e26f595f6d7c96f38facfcce3778f2f38a24b40",
+        "locator": "Theorem 8, p. 8"
+      }
+    },
+    {
+      "id": "short-w7",
+      "direction": "no",
+      "status": "published",
+      "statement": "For every integer t >= 3 the index of T(7,t) is seven.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "c9aff540e792b98f1c39fb54494a43fac7b8d5546dad5ca44b5fd71540dc01e2",
+      "entry": 8,
+      "source": "Width-five, seven and eleven implications",
+      "object": "ef3204c65d9247ac3b05122858645f2db2fb43e8",
+      "locator": "Holub et al. v2, Theorem 10, p. 9, first circumference 7, second t.",
+      "original_paper": {
+        "url": "https://arxiv.org/pdf/2005.02864v2",
+        "retrieved_utc": "2026-11-29",
+        "sha256": "44a719acc46ef3eb9df072394e26f595f6d7c96f38facfcce3778f2f38a24b40",
+        "locator": "Theorem 10, p. 9"
+      }
+    },
+    {
+      "id": "short-w12",
+      "direction": "no",
+      "status": "published",
+      "statement": "At height 7, T(12,7) has index seven.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "c9aff540e792b98f1c39fb54494a43fac7b8d5546dad5ca44b5fd71540dc01e2",
+      "entry": 9,
+      "source": "Width-five, seven and eleven implications",
+      "object": "ef3204c65d9247ac3b05122858645f2db2fb43e8",
+      "locator": "Holub et al. v2, Theorem 10, p. 9, (7,12), followed by coordinate exchange.",
+      "original_paper": {
+        "url": "https://arxiv.org/pdf/2005.02864v2",
+        "retrieved_utc": "2026-11-29",
+        "sha256": "44a719acc46ef3eb9df072394e26f595f6d7c96f38facfcce3778f2f38a24b40",
+        "locator": "Theorem 10, p. 9"
+      }
+    },
+    {
+      "id": "short-w11",
+      "direction": "no",
+      "status": "verified",
+      "statement": "The free-ended nine-row cylinder C_11 x P_9 admits no star edge-coloring with at most six colors.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "fae460fdd283459e0a38a63d0d92d67a48c4020cec6cf11b215f73f3adf8ee73",
+      "entry": 10,
+      "source": "Nine-row cylinder obstruction",
+      "object": "4edb96dbd992dde522eb36be5a9b0fac944e76b6",
+      "locator": "A, circumference 11 obstruction, height 9. The certified cylinder formula preserves all horizontal seam edges."
+    },
+    {
+      "id": "short-w11",
+      "direction": "no",
+      "status": "corollary",
+      "statement": "For every integer n >= 3, S(11,n) would imply a six-coloring of C_11 x P_9, hence S(11,n) is false.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "5b6f12d12c53042709493cc71cc8268b0a9feb02922c9143336a100228843f1d",
+      "entry": 11,
+      "source": "Width-five, seven and eleven implications",
+      "object": "cf982a448aba8bab10abb8238ae49a381040976c",
+      "locator": "Proof, pi and i with k=ceil(9/n). Lemma 1 (pp. 3–4) for k>=2, identity for k=1. Observation 1 (p. 3) compares the torus and cylinder at equal height. Restrict further to the first nine rows.",
+      "original_paper": {
+        "url": "https://arxiv.org/pdf/2005.02864v2",
+        "retrieved_utc": "2026-11-29",
+        "sha256": "44a719acc46ef3eb9df072394e26f595f6d7c96f38facfcce3778f2f38a24b40",
+        "locator": "Lemma 1, pp. 3–4 and Observation 1, p. 3"
+      }
+    },
+    {
+      "id": "short-w12",
+      "direction": "yes",
+      "status": "published",
+      "statement": "For each positive integer a, T(12,3a) admits a six-color star edge-coloring.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "52cd26d3f4c171ad8581d955d0e941efe2a3eed07864418b27323ea8dad3884f",
+      "entry": 12,
+      "source": "Edition and literature record",
+      "object": "c67d02c0c82af49d2845f0d3444867f9c8369ff9",
+      "locator": "Holub et al. v2, Corollary 3, p. 8, (a,b)=(n/3,4), then transpose.",
+      "original_paper": {
+        "url": "https://arxiv.org/pdf/2005.02864v2",
+        "retrieved_utc": "2026-11-29",
+        "sha256": "44a719acc46ef3eb9df072394e26f595f6d7c96f38facfcce3778f2f38a24b40",
+        "locator": "Corollary 3, p. 8"
+      }
+    },
+    {
+      "id": "short-w12",
+      "direction": "yes",
+      "status": "published",
+      "statement": "For every integer b >= 2, T(12,2b) admits a six-color star edge-coloring.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "52cd26d3f4c171ad8581d955d0e941efe2a3eed07864418b27323ea8dad3884f",
+      "entry": 13,
+      "source": "Edition and literature record",
+      "object": "c67d02c0c82af49d2845f0d3444867f9c8369ff9",
+      "locator": "Holub et al. v2, Theorem 6, p. 8, (a,b)=(3,n/2), first circumference 12.",
+      "original_paper": {
+        "url": "https://arxiv.org/pdf/2005.02864v2",
+        "retrieved_utc": "2026-11-29",
+        "sha256": "44a719acc46ef3eb9df072394e26f595f6d7c96f38facfcce3778f2f38a24b40",
+        "locator": "Theorem 6, p. 8"
+      }
+    },
+    {
+      "id": "short-w12",
+      "direction": "yes",
+      "status": "verified",
+      "statement": "There exists a six-color star edge-coloring of T(13,12) containing a coloring of T(4,12) with the specified seam.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "88b766c18db53a787f443e2f77b8b0f1b1684c6122f55f2203842829038d2693",
+      "entry": 14,
+      "source": "Verification report for the 13 × 12 containment witness",
+      "object": "b5d4761f926561d67b0f52e805e643fe104a4204",
+      "locator": "Finite witness inspection, rows with first four V, first three H and last H. Swap factors on the outer torus for n=13.",
+      "witness": {
+        "path": "inputs/containment-13x12.txt",
+        "object": "9532806e8a2de387b68a52959c36569e1a2d7031",
+        "bytes": 336,
+        "sha256": "c2da55ff0cb1dd5ceeea75db13ba5f74ae7f4e5bb25ff9401bf3c952a8ae5bec"
+      }
+    },
+    {
+      "id": "short-w12",
+      "direction": "yes",
+      "status": "corollary",
+      "statement": "The contained width-four coloring in the width-thirteen witness gives S(12,17).",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "88b766c18db53a787f443e2f77b8b0f1b1684c6122f55f2203842829038d2693",
+      "entry": 15,
+      "source": "Verification report for the 13 × 12 containment witness",
+      "object": "b5d4761f926561d67b0f52e805e643fe104a4204",
+      "locator": "From the witness to general conclusions, seam. Holub et al. v2, Lemma 2, p. 4, H=C_12, widths 4,13, coefficients (1,1), then transpose.",
+      "original_paper": {
+        "url": "https://arxiv.org/pdf/2005.02864v2",
+        "retrieved_utc": "2026-11-29",
+        "sha256": "44a719acc46ef3eb9df072394e26f595f6d7c96f38facfcce3778f2f38a24b40",
+        "locator": "Lemma 2, p. 4"
+      },
+      "witness": {
+        "path": "inputs/containment-13x12.txt",
+        "object": "9532806e8a2de387b68a52959c36569e1a2d7031",
+        "bytes": 336,
+        "sha256": "c2da55ff0cb1dd5ceeea75db13ba5f74ae7f4e5bb25ff9401bf3c952a8ae5bec"
+      }
+    },
+    {
+      "id": "short-w12",
+      "direction": "no",
+      "status": "corollary",
+      "statement": "A six-color star edge-coloring of T(12,11) would restrict after transposition to a six-coloring of C_11 x P_9, contradicting A.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "fae460fdd283459e0a38a63d0d92d67a48c4020cec6cf11b215f73f3adf8ee73",
+      "entry": 16,
+      "source": "Nine-row cylinder obstruction",
+      "object": "4edb96dbd992dde522eb36be5a9b0fac944e76b6",
+      "locator": "A at (11,9), rows 0..8 of T(11,12), 99 horizontal and 88 vertical edges."
+    },
+    {
+      "id": "short-w12",
+      "direction": "no",
+      "status": "verified",
+      "statement": "For every integer t >= 3, T(19,t) admits no six-color star edge-coloring, in particular at t=12.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "5b4d758b765790fdc5ca57b920c415bc55968f8c73b9fc64c61a6b28eb436f65",
+      "entry": 17,
+      "source": "Width-19 five-row band obstruction",
+      "object": "6580719f3f0ec03f993f280d847723bf8e554a60",
+      "locator": "D1, existence preservation and complete coverage, acyclic graph of five-row bands. Transpose T(19,12)."
+    },
+    {
+      "id": "short-w12",
+      "direction": "yes",
+      "status": "verified",
+      "statement": "For each integer m >= 20 there exists a six-color star edge-coloring of T(m,12).",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "15428314b3af238dbd69356058ff53ac66be64736a6cb9f4f5a3e0c52a87f610",
+      "entry": 18,
+      "source": "Periodic upper bound in Lean",
+      "object": "c11e455b4b32706d8b5134ed308e53254b53d516",
+      "locator": "upper_ge20 (m : Nat) (hm : 20 <= m), first conjunct, lines 43-47."
+    },
+    {
+      "id": "short-w12",
+      "direction": "yes",
+      "status": "corollary",
+      "statement": "For all integers n >= 20, T(12,n) admits a star edge-coloring with at most six colors.",
+      "commit": "80badf5de72f270d2cde97f3a729cbdd429be8f5",
+      "sha256": "b2ebb50bfc82260a9851cb278bde37bec717c8e937912da120d6e798414907f1",
+      "entry": 19,
+      "source": "Width-twelve implications",
+      "object": "8597b3b4e24c1d8acfef5399c4de5a995cd54f65",
+      "locator": "Heights 19 and 20: specialize upper_ge20 at m=n, project with .1 and transpose. At n=20,23 the source height is 12."
+    }
+  ]
+}

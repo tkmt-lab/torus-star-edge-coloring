@@ -1,0 +1,213 @@
+\section{Fixed widths and the width-eighteen torus}
+
+Throughout this section $n$ is any integer at least three. We write
+$S(w,n)$ for the existence of a star edge-coloring of $C_w\square C_n$
+from the palette $\{0,\ldots,5\}$. The following table gives the
+equivalences proved below. Each row refers to both periodic directions.
+\[
+\begin{array}{c|rrrrrrrrrrr}
+ w&4&8&9&10&13&14&15&16&17&18&19\\ \hline
+ d&2&2&3&4&12&4&3&2&12&3,4&\text{none}
+\end{array}
+\]
+Here $S(w,n)$ holds exactly when at least one entry $d$ in its column
+divides $n$. The finite lemmas cited below are identified by their
+verification items and by the claim identifiers used in the source table.
+
+\paragraph{From a torus to a walk.}
+Fix a column origin and its orientation. Pull a coloring back along the
+coordinate projection from the square lattice to the torus. The four
+incident edges map bijectively even at circumference three. A
+two-colored obstruction upstairs would project to a nonbacktracking
+alternating walk of four edges. A vertex repeat after two steps requires
+backtracking, and a repeat after three steps would make two edges of
+the same color incident in a triangle. The only possible repeat is
+therefore the start at the fourth step. The projection is a forbidden
+simple path or a forbidden four-cycle, including a circuit around an
+axis of length four. The same argument gives vertical repetition by the
+cover $T(w,kh)\to T(w,h)$ and horizontal repetition by $T(kw,h)\to T(w,h)$.
+Restricting a lifted coloring to any consecutive $h$ rows of the
+vertically open cylinder $C_w\square P_h$ preserves the star condition.
+
+Slide a window up one row. Its first and last overlapping parts are the
+ends of a directed edge. A coloring yields a walk that returns after
+$n$ steps to the same columns with the same physical colors. A window
+may be stored up to one palette permutation if every compatible
+correspondence, including completions on unused names, is retained when
+joining windows. With $\sigma$ mapping the current local names to
+physical colors and $\delta$ mapping the next names to the current
+names, the next assignment is $\sigma\delta$. On returning to the first
+window one can choose the original completion on unused names.
+In a strongly connected component of this expanded graph, choose paths
+from a root of lengths $D(u)$ to its states $u$. The gcd of the integers
+$D(u)+1-D(v)$ over its arcs $u\to v$ divides every closed-walk length, since the depth terms cancel on summation. Different components can impose
+different divisors. Existence will be established by physical edge
+assignments including the closing seams.
+
+\paragraph{Width four (\texttt{fixed-w4}).}
+Theorem~6 of Holub et al.\ (p.~8) already gives six colors at
+every even height here. For odd heights, their Theorem~5 (p.~7)
+covers height three by transposition, Proposition~1 (p.~8) gives
+index seven at heights five, seven, nine and eleven, and Theorem~7
+(p.~8) gives the upper bound seven for odd heights at least thirteen.
+The following row argument excludes six colors at every odd height.
+
+A row records its four horizontal edges and the four vertical edges on
+each side. In a proper coloring, two consecutive edges of colors $a,b$
+extend to a forbidden alternation precisely when their two outer
+vertices admit extensions of colors $b,a$, respectively. A row
+transition enforces this test for horizontal and mixed pairs and
+matches its four shared vertical edges. For vertical pairs it carries
+one bit per column recording whether the outgoing color occurs at the
+vertex below. Updating these bits at every join, including the last,
+tests vertical pairs as well. Every torus coloring thus gives a closed
+walk of row states. The width-four finite lemma leaves 272 row and mask
+types after deleting sources and sinks. Expanded with physical names,
+the graph has 195,840 vertices and 318,240 arcs. Every internal arc of
+each recurrent component crosses a bipartition, so a return requires
+even $n$.
+
+Two verified cyclic blocks have heights four and six. In both, the
+first three rows of outgoing horizontal and vertical colors are the
+same, column by column. Any four successive rows across a join therefore
+occur in the cyclic block just before the join. Four consecutive row
+words suffice to see every forbidden four-edge pattern. Thus the blocks
+may be joined in either order with the same names. They realize every
+even $n\ge4$ by using height-four blocks, with one height-six block when
+$n\equiv2\pmod4$. The width-four verifier read the existing proof before
+checking its argument and recomputing the finite lemma.
+
+\paragraph{Complete horizontal rings (A1).}
+For \texttt{fixed-w8}, \texttt{fixed-w9}, \texttt{fixed-w10} and
+\texttt{fixed-w13}, the A1 row cover has respectively 21, 3, 21 and 12
+horizontal ring representatives. A row omitted from the first three
+lists fails a central-row extension test on a cylinder of 11, 9 or 9
+rows, respectively. At width 13 the test on 11 rows grows the list of
+allowed central rows. A completed exclusion of a central patch applies
+at every translate on that same row. The 44 remaining oriented patches
+have horizontal return lengths divisible by two after color transport,
+so they cannot surround a ring of length 13. Residual window tests
+allow all rotated, reflected and renamed copies of the retained rings.
+
+At widths eight and nine the windows consist of four layers of
+horizontal and upward edges. At widths ten and thirteen they retain
+only three successive horizontal rings, shifted by one ring at a time.
+Each true coloring produces these windows. The A1 calculation gives
+the following sets of component periods after restoring color names,
+in increasing width order.
+\[
+ \{2,4,8,16\},\qquad \{3,12\},\qquad \{4\},\qquad \{12\}.
+\]
+They force $2\mid n$, $3\mid n$, $4\mid n$ and $12\mid n$,
+respectively. For widths nine, ten and thirteen, verified full-edge
+blocks of heights three, four and twelve lift to every required
+multiple. For width eight, cyclic blocks of heights four and six
+and their cyclic concatenation of height ten certify all four ordered
+joins in the same physical colors. Crossing two distinct successive
+seams requires at least five steps because an intervening block has
+height at least four. Every forbidden configuration at a join would
+therefore already appear in one of the three checked tori. As at
+width four, the two block sizes realize every even height in the domain.
+
+\paragraph{A residue on five-column windows (B1 and B2).}
+For \texttt{fixed-w14} and \texttt{fixed-w16}, record all four
+incident colors in a fixed order at each vertex. Extend $2\times2$
+arrays of these stars to $5\times5$ squares by matching overlapping
+stars, testing the two-edge extension criterion above. A translate of
+a coloring supplies all required extensions, vertical recurrence, and
+a horizontal return in exactly $w$ steps. Requiring these conditions
+throughout the extension leaves a cover of 10,994 squares for B1 and
+29,800 for B2. The lower and upper four rows of each square use at
+least five colors. Expand each overlap using all $6!$ palette
+permutations. B1 assigns a residue modulo four to each such literal
+state, B2 a residue modulo two. The assignments on 7,460,640 and
+14,872,320 states, respectively, increase by one on every forward arc.
+Returning to the original state after $n$ shifts forces the indicated
+modulus to divide $n$.
+
+For B1 repeat the verified $14\times4$ block vertically. For B2 the
+two width-four tiles of heights four and six agree on the first two
+rows of outgoing edges and on the vertical colors entering the first
+row. Thus the first two rows of full stars agree. Each three-row
+neighborhood across any join occurs in an original cyclic tile, which
+checks the two-edge extension criterion at the seam. Stack to any even
+height as before, then repeat these four columns four times to obtain
+width sixteen.
+
+\paragraph{Cycles of literal overlaps (C1 and C2).}
+For \texttt{fixed-w15} and \texttt{fixed-w17}, join rectangles by their
+internal edges and test the new adjacencies, four-edge paths and
+four-cycles. On five columns, extend five rows to six. Each translate
+must lie on a vertical circuit and return horizontally in exactly $w$
+steps even with any one color distinguished. These necessary tests
+leave two six-row words for C1 and 204 for C2. The first and last five
+rows, expanded in all physical names, define a permutation in each
+case. At width fifteen its 1,440 states form 480 cycles of length three.
+At width seventeen its 146,880 states form 12,240 cycles of length
+twelve. Every state in a torus returns after $n$ shifts, yielding the
+necessary divisors. For the converse, matching the five-column strips
+on four columns in literal colors produces checked full-edge witnesses
+at $15\times3$ and $17\times12$. Their vertical covers give every
+claimed height.
+
+\paragraph{Width nineteen (D1, \texttt{fixed-w19}).}
+Every true $5\times5$ window has neighbors on all four sides. Imposing
+this support and horizontal return in 19 steps, first on overlaps alone
+and then tracking one and two named colors, leaves 332 squares.
+Matching four columns in physical colors around all 19 positions,
+including both sides of column zero, gives 25,878 five-row bands up to
+global renaming with fixed origin. Draw an arc from the first four rows
+of each band to the last four, normalizing the names in each endpoint.
+A literal return would project to a positive closed walk even here.
+Source deletion removes all 39,140 vertices of this graph, whose longest
+directed path has six arcs. Thus no height admits six colors. This
+uses the all-height torus assertion D1.
+
+\paragraph{Width eighteen (P, \texttt{fixed-w18}).}
+For the two base heights the following words specify the physical
+colors. In row $y$, repeat the pair of words horizontally the indicated
+number of times, digit by digit in order of increasing $x$. They give
+$H(x,y)$ and $V(x,y)$ including the closing edges.
+\[
+\begin{array}{r|r|ll|r}
+ h&y&H&V&\text{copies}\\ \hline
+ 3&0&042&153&6\\
+  &1&204&531&6\\
+  &2&420&315&6\\ \hline
+ 4&0&024512&131043&3\\
+  &1&453205&010431&3\\
+  &2&321542&404310&3\\
+  &3&150235&343104&3
+\end{array}
+\]
+The two blocks pass the physical checks on 108 and 144 edges,
+respectively, including the vertical four-circuits at height four.
+Repeating one entire base vertically proves $S(18,n)$ whenever
+$3\mid n$ or $4\mid n$.
+
+Suppose now that $3\nmid n$ and $4\nmid n$ and that a coloring exists.
+P starts with all compatible $2\times2$ arrays of ordered vertex stars,
+then joins rectangles with every compatible renaming on the overlap.
+From the $4\times4$ stage onward, the period test uses the states with
+their color assignments. Horizontally a component divisor must divide
+18. Vertically a divisor divisible by three or four is incompatible
+with the assumed $n$. After each deletion the putative coloring would
+still supply all of its translates. P obtains 33,716 windows of eleven
+columns and four rows. Windows starting in columns zero and nine must
+match by a \emph{single} permutation on both pairs of shared columns,
+$9,10$ and $0,1$. Checking every cyclic start of the resulting band
+leaves 9,842 four-row bands from 9,914 candidate joins. This covers
+every band of a coloring at a height satisfying the contradiction
+hypothesis.
+
+Each band advances from its lower three rows to its upper three.
+On expanding these overlaps with color transport, the component
+divisors are 3 for two bands, 4 for 9,660 bands and 72 for 180 bands.
+A closed walk stays in one component, so its length $n$ must be
+divisible by three or four. This contradicts the hypothesis.
+Two bands have identical normalized endpoints but induce color
+permutations of order three. Even there physical return takes three
+steps along the repeated band. The width-eighteen calculation was derived independently from the
+problem statement. Its authors did not subsequently compare the two sets of proof files.
+In particular, P excludes heights 22 and 25, while either base repeated
+to height 24 gives a coloring.

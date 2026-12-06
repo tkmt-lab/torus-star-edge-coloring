@@ -1,0 +1,155 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,microtype}
+\usepackage[margin=1in]{geometry}
+\usepackage[hidelinks,pdfusetitle]{hyperref}
+\usepackage{accsupp}
+% Supply one Unicode character for each composite math relation on copy.
+\newcommand{\copyrelation}[2]{\mathrel{\BeginAccSupp{method=hex,unicode,ActualText=#1}#2\EndAccSupp{}}}
+\let\printednotin\notin
+\let\printedmapsto\mapsto
+\renewcommand{\notin}{\copyrelation{2209}{\printednotin}}
+\renewcommand{\mapsto}{\copyrelation{21A6}{\printedmapsto}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\idx}{\chi'_{\mathrm{st}}}
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\title{The star chromatic index of every product of two cycles}
+\author{Tatsuhiko Takimoto}\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+We determine the minimum number of colors in a star edge-coloring of
+$C_w\square C_n$ for every pair of integers $w,n\ge3$. The index takes
+the values six and seven. When the shorter circumference is below twenty,
+a table gives the complete set of admissible heights. When both lengths are at least twenty,
+six colors suffice exactly when both lengths are multiples of three,
+both are even with at least one divisible by four, or at least one is
+divisible by twelve. In particular the squares of side $12k+1$, $k\ge2$,
+have index seven, resolving Conjecture~3 of Holub et al.\ in the negative.
+\end{abstract}
+\section{The graph and its star chromatic index}
+For $s\ge3$, let $C_s$ be the simple undirected cycle on the residues
+modulo $s$. A vertex of $T(w,n)=C_w\square C_n$ is a pair $(x,y)$ of
+residues modulo $w$ and $n$, respectively. Write $H(x,y)$ and $V(x,y)$
+for the undirected edges from $(x,y)$ to $(x+1,y)$ and $(x,y+1)$.
+Counting these once at each vertex gives $2wn$ physical edges, including
+the horizontal and vertical seams. A star edge-coloring is proper and
+uses at least three colors on every simple four-edge path (five distinct
+vertices) and every four-cycle (four distinct vertices). A four-cycle
+may run around a single factor. Let $S(w,n)$ mean that such a coloring
+exists with at most six colors, and let $\idx(T(w,n))$ be the minimum
+palette size. Swapping coordinates interchanges $H(x,y)$ and $V(y,x)$
+and preserves incidence, simple paths and cycles.
+
+An earlier literature check credits a ProbXiv post~\cite{P3} with
+six-color constructions at height twelve for all $m\ge36$. For another
+post~\cite{P2}, it records checking a six-color table for
+$C_{13}\square C_{12}$ and the $C_4\square C_{12}$ formed by closing its
+first four columns. To obtain the same range from that table, the
+width-four coloring must be contained in the width-thirteen coloring
+in the sense of Lemma~2 of Holub et al.~\cite{H}, with matching
+closing-edge colors at the seam in each row. This condition remains unverified
+for the posted table. Under this hypothesis, gluing gives widths $4a+13b$ for integers $a,b\ge0$,
+$a+b>0$. Take $b=0,1,2,3$ and $a=9,6,3,0$, respectively, for
+$36$ through $39$, then add four repeatedly. This common height gives
+Conjecture~2 for $m\ge36$. Vertical repetition and restriction give
+Conjecture~1 there for all $n\ge3$.
+
+\begin{theorem}\label{torus-class}
+Let $w,n$ be any integers at least three and put
+$a=\min(w,n)$, $b=\max(w,n)$. If $a<20$, then $S(w,n)$ holds exactly
+when $b$ belongs to the height set for $a$ in Table~\ref{height-table}.
+If $a\ge20$, then $S(w,n)$ holds exactly when
+\[
+ (3\mid a\ \land\ 3\mid b)\quad\lor\quad
+ (2\mid a\ \land\ 2\mid b\ \land\ (4\mid a\ \lor\ 4\mid b))
+ \quad\lor\quad (12\mid a\ \lor\ 12\mid b).
+\]
+The index is six whenever $S(w,n)$ holds and seven otherwise.
+\end{theorem}
+
+\input{data}
+\begin{proof}
+The fixed-width equivalences proved in Sections~2 and~3 apply at
+\emph{every} integer height at least three. Thus when $a<20$ we may
+apply the row for $a$ at height $b$, including when $b\ge20$.
+When $a\ge20$ both parameters meet the hypotheses of Section~4.
+The factor exchange carries each conclusion back to $(w,n)$.
+
+For the lower bound (\texttt{build-lower}), delete the $w$ edges
+$V(x,n-1)$ to obtain $C_w\square P_n$, where $P_n$ has $n$ vertex
+rows and free ends. Restriction preserves each incident pair and each
+forbidden subgraph in the cylinder. Corollary~2 of Holub et al.\
+\cite[p.~7]{H} gives the cylinder lower bound six for $w,n\ge3$.
+For the upper bound (\texttt{build-upper}), apply their Theorem~11
+\cite[p.~10]{H} with $(m,n)=(a,b)$, for which $3\le a\le b$.
+The resulting upper bound seven and the definition of $S$ give the index.
+\end{proof}
+
+The periodic constructions use the projection from $T(iw,jn)$ to
+$T(w,n)$ obtained by reducing coordinates, for positive integers $i,j$.
+Pulling colors back preserves properness since this map is locally
+bijective on incident edges. An alternating two-color walk of length
+four upstairs would project to an alternating walk downstairs. It
+cannot immediately reverse an edge. A return after three steps would
+give a triangle whose first and third edges meet with the same color.
+Hence the projection of a forbidden path or cycle is a simple four-edge
+path or a four-cycle, including an axial circuit of length four.
+This proves that a star coloring lifts, even for bases of circumference
+three or four. One may subsequently restrict a lifted coloring to
+consecutive rows, omitting the closing edges, to obtain a cylinder.
+
+\input{short}
+\input{fixed}
+\input{large}
+
+\appendix
+\section{Sources, tables and reproduction}
+Each proof identifier occurs in the accompanying machine-readable ledger
+\texttt{claims.json}. Its source entries give the implication, quantified
+statement, source object, locator and SHA-256. The references to Holub
+et al.\ use the printed pages of arXiv:2005.02864v2. The earlier
+nine-width ledger also identifies individual certificates inside archives.
+The width-four calculation was repeated after its proof had been read.
+The width-eighteen calculation and the two large-grid derivations each
+started from the problem statement alone. Their authors did not subsequently
+compare the files from the separate proofs.
+
+The following index lists each claim with its source entries in ledger
+order. Each number identifies one entry (counting from one); entries
+sharing an identifier can supply different premises of the same implication.
+\input{source-index}
+\input{residues}
+The finite transpose and residue checks in \texttt{results.json} audit
+the transcription. The universal conclusions use the proofs in the
+three preceding sections. From the archived checkout the command in
+\texttt{REPRODUCE.md} regenerates the tables, ledger and PDF. From
+this output directory, running pdfLaTeX twice on \texttt{paper.tex}
+typesets the document using the local section and table files.
+
+\begin{thebibliography}{1}
+\bibitem{H} P.~Holub, B.~Lu\v zar, E.~Mihalikov\'a,
+M.~Mockov\v ciakov\'a and R.~Sot\'ak.
+Star Edge-Coloring of Square Grids.
+\emph{Applied Mathematics and Computation} \textbf{392} (2021), 125741.
+Theorem numbers and pages follow \href{https://arxiv.org/pdf/2005.02864v2}{arXiv:2005.02864v2}.
+\bibitem{P2} ProbXiv, problem page on star edge-coloring of square grids
+(URL ending in 2). Public post before peer review.
+An earlier literature check records August~17 in connection with this
+post and its coloring table. Individual answer dates could not be
+verified. Direct retrieval on 2026-11-30 returned HTTP~402.
+\url{https://probxiv.com/problems/star-edge-coloring-of-square-grids-2}.
+
+\bibitem{P3} ProbXiv, problem page on star edge-coloring of square grids
+(URL ending in 3). Public post before peer review.
+The earlier check attributes the height-twelve range $m\ge36$ to this
+page and gives no display date for it or its answers.
+Direct retrieval on 2026-11-30 returned HTTP~402.
+\url{https://probxiv.com/problems/star-edge-coloring-of-square-grids-3}.
+
+\end{thebibliography}
+\end{document}

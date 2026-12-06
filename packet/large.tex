@@ -1,0 +1,256 @@
+\section{Tori with both circumferences at least twenty}
+
+\paragraph{Theorem (\texttt{large-q}).}
+For all integers \(w,n\geq20\), the torus \(T(w,n)=C_w\mathbin{\square} C_n\)
+admits a star edge-coloring with at most six colors if and only if at least
+one of the following holds.
+\begin{enumerate}
+\item \(3\mid w\) and \(3\mid n\).
+\item \(2\mid w\) and \(2\mid n\), with \(4\mid w\) or \(4\mid n\).
+\item \(12\mid w\) or \(12\mid n\).
+\end{enumerate}
+We give the two computer-assisted derivations, Q (square windows) and Q2
+(row transfers). A window records the colors of actual edges, including
+those leaving its boundary. The finite counts below refer to the
+certificates identified in the source records for \texttt{large-q}.
+
+\subsection*{Constructions and seams}
+
+\paragraph{Block lemma (Q, \texttt{large-q}, existence).}
+At a vertex \((x,y)\), write the ordered pair of colors on the east and
+north edges. A row of such pairs repeats horizontally, with one pair
+per vertex of its basic width. Read a cyclic list of row blocks vertically,
+including the north edges in its last row. Q gives the following block
+heights for each basic width.
+\[
+\begin{array}{c|l|l}
+\text{width}&\text{heights}&\text{attainable target heights at least }20\\ \hline
+3&3&\text{multiples of }3\\
+4&4,18&\text{even integers}\\
+12&8,9,12,13,23&\text{all integers}
+\end{array}
+\]
+For width four, start with \(20=5\cdot4\) or \(22=18+4\) and add fours.
+For width twelve the eight starting heights \(20,\ldots,27\) are respectively
+\(8+12,8+13,9+13,23,12+12,12+13,13+13,9+9+9\). Add eights.
+Repeat horizontally to any multiple of the basic width. Exchanging the
+coordinates exchanges the east and north colors and preserves incidence,
+paths and cycles.
+
+The width-three pattern has period three in both coordinates. Its local
+tests on a repeated torus with both circumferences at least twenty cover
+every starting phase and direction on the plane. For each of the other
+two widths all blocks have height at least four. The colors on any
+incident pair, four-edge path or four-cycle lie within one block or two
+consecutive blocks. The physical-edge check on cyclic repetitions of all
+\(1+2^2+5^2=30\) ordered pairs checks every such contact, including the
+last-to-first contact and the horizontal wrap. It checks properness and
+both types of forbidden two-colored configurations. The same local tests
+therefore suffice for every cyclic list of admissible height. Small basic
+widths here specify periods of edge labels on the plane. Four steps on a
+target of size at least twenty in each direction can be read on the plane
+without identifying distinct nearby vertices.
+
+\paragraph{Insertion lemma (Q2, \texttt{large-q}, existence).}
+For the first family Q2 assigns colors by
+\[
+ H(x,y)=(x+y)\bmod 3,\qquad V(x,y)=3+((y-x)\bmod3)
+\]
+on the east and north edges. Both wrap equations hold, and \(21\times21\)
+contains all phases of the four-step test. For the even family, Q2 uses
+height four and a base of length 20 or 22 with an insert of length four.
+For height twelve the base lengths are \(23,25,29,31\), with insert length
+twelve. These are the least lengths at least twenty in the four classes
+coprime to twelve. An even length or a length divisible by three paired
+with a multiple of twelve was already covered. Each base and its insert
+return to the very same two columns in physical colors. After \(q\)
+insertions the width is the base length plus \(q\) times the insert length.
+Repeat vertically to any multiple of the base height and allow axis exchange.
+The tests with \(q=0,1,2\) include each base/base, base/insert, insert/base
+and insert/insert contact that can occur, at all vertical phases. Four
+edges span at most five columns and each block has width at least four.
+Thus the tested contacts suffice for every \(q\geq0\). Both constructions
+specify each of the \(2wn\) edges, including the two seams.
+
+\subsection*{The square-window exclusion}
+
+\paragraph{Window and return lemma (Q, \texttt{large-q}, necessity).}
+The star at a vertex is its ordered list of four distinctly colored
+incident edges. Neighboring stars agree on their common edge. For two
+edges of colors \(a,b\) incident to a center, the edge of color \(a\)
+can be extended at its far end by color \(b\), and the edge of color \(b\)
+by color \(a\), precisely when their central pair completes an alternating
+four-edge walk. Properness prevents backtracking. The torus in this
+size range has no triangles, so the two extensions give a simple path if
+their endpoints differ and a four-cycle if they coincide. Conversely, the
+central pair of every forbidden path or cycle witnesses this test.
+
+Record a square of stars up to a simultaneous renaming of the six colors.
+Normalize by order of first appearance, allowing every compatible choice
+for unused names. Enumerate the small squares by the star test. Grow a
+square by overlapping its four corner subsquares, requiring agreement on
+the shared strips. A true coloring supplies all four extensions at every
+translate, including translates across a seam. Deleting a square that
+cannot occupy some required corner, even repeatedly, preserves every true
+coloring. On an overlap using five or six colors the matching permutation
+is unique. The calculation checks this condition wherever it uses uniqueness.
+
+For displacement \(d=(a,b)\), a true orbit gives a closed walk in a
+strongly connected component of the directed overlap graph. It has length
+\[
+ L_d=\operatorname{lcm}(w/\gcd(w,|a|),n/\gcd(n,|b|))
+\]
+and the product of its color permutations is the identity. Here the
+overlap fixes at least five names, so return to the starting physical
+colors fixes the sixth as well. To test the length, let \(l_u,P_u\) be
+the length and color transport along a tree path from the component root
+to \(u\). For an edge \(u\to v\) with transport \(f\), attach permutation
+\(P_u f P_v^{-1}\) and integer weight \(l_u+1-l_v\). On the at most \(6!\)
+permutations generated, take the gcd of the weight differences of
+alternative visits to the same permutation. Modulo this gcd the weight
+is well defined. On a physical return the tree terms cancel, so its
+length must be divisible by the gcd. If all differences vanish, the
+weight at the identity is exactly zero, ruling out a positive return.
+A second deletion uses integer potentials on overlaps. The sum of right
+minus left, or top minus bottom, over a torus is zero by translation.
+When every contribution is nonnegative, a strictly positive one cannot
+occur. The same argument applies to orbit sums after summing frequencies
+over the eight rotations and reflections of the configuration, including
+transposed tori. Q checks the certificate inequalities in integers.
+
+\paragraph{Excluding the complement (Q, \texttt{large-q}).}
+If neither length is divisible by four, failure of the first condition gives N1 after an axis exchange. Otherwise choose a multiple of four. Failure of the third condition makes its gcd with twelve equal to four, and failure of the second makes the other length odd. This gives N2.
+\begin{enumerate}
+\item[N1.] Neither circumference is divisible by four and \(3\nmid w\).
+The overlap, potential and axial return tests leave \(2{,}476\) six-by-six
+windows. For displacements \((\pm2,1),(\pm1,2)\), the order divides
+\(\operatorname{lcm}(w,n)\), which is indivisible by four. Testing these
+orders leaves \(2{,}324\) windows. Rebuilding the overlaps and applying
+the tests again leaves none.
+\item[N2.] \(w\) is odd and \(\gcd(n,12)=4\). A globally four-periodic
+vertical pattern would give an even horizontal return, by the width-four
+cyclic-window test. Five adjacent four-periodic columns force the sixth
+to be four-periodic since every candidate that breaks the equality lies
+outside a vertical closed walk. The analogous propagation test on adjacent
+columns then forces each column of a putative coloring to vary somewhere
+under a four-step shift. To retain this information, for each column tag
+each vertical phase modulo four and each edge direction by whether its
+physical color varies on that phase. Lift the vertical component by
+the color permutation and row phase. Its set of varying entries contains
+those of any true closed walk in it. If a walk holds an entry constant
+that varies in the component, restrict to each possible constant color
+and take components again. Following the true choices recovers its tag.
+Requiring shared column tags to agree horizontally and to rotate
+vertically leaves \(2{,}476\) windows. Their central four-by-four squares
+occupy four overlap components of 82 squares each. All translates of a
+true coloring lie in one component by connectedness.
+
+Extend each component to nine-by-nine squares and read a parallelogram
+in the horizontal direction and one of \((\pm2,1),(\pm1,2)\), retaining
+the original directional colors. Even when these steps span a sublattice
+of index two, one coset still has horizontal period \(w\).
+The diagonal order is even. The overlap test propagates diagonal
+two-periodicity from one column to all columns, in which case the
+required horizontal factor in the four components is respectively
+\(8,4,4,8\). Otherwise tag the changes on the two diagonal phases as
+above. The last \(42,153,153,42\) tagged candidates respectively all
+require an even horizontal return. Both alternatives contradict odd \(w\).
+\end{enumerate}
+Every deletion is necessary for a periodic coloring at its actual
+circumferences. The absence of a surviving window excludes each whole
+family.
+
+\subsection*{An independent row-transfer exclusion}
+
+\paragraph{Reduction and row-return lemma (Q2, \texttt{large-q}).}
+If \(T(w,n)\) admits a coloring, repeating its physical edges gives one
+on \(T(iw,jn)\) for all positive \(i,j\). Reduction modulo the smaller
+circumferences preserves the local tests. Distinct vertices of a simple
+four-edge path cannot be identified at these circumferences, and a
+four-cycle projects to a four-cycle. Both tori are triangle-free.
+Consequently exclusion at a multiple rules out the original pair.
+A positive multiple of \(s\) can realize the residue \(r\bmod12\)
+whenever \(\gcd(s,12)\mid r\). Thus N1 lifts to circumferences
+\((W,N)\equiv(2,6)\pmod {12}\), and N2 to \((3,4)\pmod {12}\).
+
+Q2 extends rectangles one row or column at a time, matching all colors on
+the overlap under every compatible permutation and checking central edge
+pairs as above. Restricting a genuine rectangle to its two overlapping
+subrectangles witnesses its inclusion. Pruning by neighbors and recurrence
+leaves \(14{,}082\) common four-by-four windows. For a length modulus \(m\),
+retain both length and transport in
+\((\mathbb Z/m\mathbb Z)\times S_6\). If \(F_u\) is the pair for the tree
+path to \(u\), enumerate the subgroup generated by
+\(F_u(1,\pi_e)F_v^{-1}\) over edges \(e:u\to v\).
+For a true return of length \(L\), one can use the same physical naming
+at both ends, extending it to unused colors. Tree terms telescope,
+and \((L\bmod m,\mathrm{id})\) must belong to the subgroup.
+The axial tests use \(W,N\). Every integer displacement also returns in
+\(\operatorname{lcm}(W,N)\) steps. In case \((2,6)\) the latter length
+is \(6\bmod12\). The final axial, diagonal and horizontal tests take
+\(1{,}193\) windows to \(154\), then \(64\), then zero.
+
+\paragraph{Odd circumference lemma (Q2, \texttt{large-q}).}
+For \((W,N)\equiv(3,4)\), compare the top and bottom halves of a
+four-column, eight-row window. The vertical four-step orbit closes after
+\(N/4\equiv1\bmod3\) steps. For each column, row phase and direction,
+mark a bit if that edge color differs somewhere along the orbit.
+A true mask is the union of observed differences on its closed walk.
+Start with the union in a strongly connected component. If the true
+union is smaller, delete the windows carrying a bit absent from the walk
+and take components again. Branching on each such candidate bit retains
+every true mask. Matching the masks across horizontal overlaps leaves
+\(3{,}612\) windows. An integer potential on the four boundaries gives
+left plus top minus right minus bottom between \(-17\) and \(0\) on
+every window. Its torus sum vanishes, leaving only the \(2{,}744\) zeros.
+Axial returns remove two more. The resulting four overlap components
+form two pairs under coordinate symmetries.
+
+In oriented physical coordinates \((u,v)\) of periods \(U,V\), read
+the rows at \((z,t)=(u-2v,v)\). Every sheared five-by-five window fits in a physical \(13\)-by-\(5\)
+rectangle, so extending the physical windows to that size covers every translate. Each of the two oriented
+catalogs yields \(3{,}079\) such patterns. Mark \(z\) where
+the original north edges at \((z,t)\) and \((z+1,t)\) have equal colors.
+In every pattern the mark is constant vertically and each four consecutive
+\(z\)'s contain at most one. The period vectors \((U,0),(-2V,V)\)
+make \(U\) and \(2V\) periods of the mark sequence. If every four sites
+contained a mark, subtracting consecutive four-site sums would give
+exact period four. That would require \(4\mid U\) and \(4\mid 2V\),
+although one of \(U,V\) is odd. Each row therefore contains four
+consecutive unmarked sites. Requiring this in the horizontal component
+and matching the flags for variation under \(t\mapsto t+4\) leaves
+11 patterns. Expanding all six color names gives \(7{,}920\) windows.
+A separate physical-color check labels the two sides of the transfer
+graphs. Each of the \(9{,}360\) horizontal transitions \((1,0)\)
+and \(10{,}800\) original vertical transitions \((-2,1)\) changes side.
+A return in either physical direction has even length, contradicting
+the odd circumference. This finishes the independent exclusion.
+
+\subsection*{The index and Conjecture 3}
+
+The two proofs decide \(S(w,n)\) without an upper limit on either
+circumference. As a check on their tables, pulling the 36 cells of Q2
+back by \((r,s)\mapsto(\gcd(r,12),\gcd(s,12))\) agrees with Q on each
+ordered residue pair. Of these, 48 admit constructions and 96 have exclusions.
+The bounds \texttt{build-lower} and \texttt{build-upper} give the index.
+Indeed, deleting the vertical wrap edges gives the spanning cylinder
+\(C_w\mathbin{\square}P_n\), whose lower bound is six by Holub et al.,
+arXiv:2005.02864v2, Corollary~2 (p.~7). Restriction preserves all tests
+on this subgraph. Theorem~11 (p.~10), at
+\((\min(w,n),\max(w,n))\), gives the upper bound seven.
+The index is six on the union in \texttt{large-q} and seven on its complement.
+
+\paragraph{Corollary (\texttt{large-c3}).}
+Conjecture~3 of Holub et al., \emph{Star Edge-Coloring of Square Grids},
+arXiv:2005.02864v2, p.~13, asks whether there is a single \(L\) such
+that the star chromatic index is six for every pair \(w,n\geq L\).
+Given any proposed \(L\), take any integer \(k\geq2\) with \(12k+1>L\)
+and put \(w=n=12k+1\). Both circumferences are at least 25 and congruent
+to one modulo twelve. They satisfy none of the three construction
+conditions, so necessity in \texttt{large-q} excludes six colors.
+Theorem~11 at \((12k+1,12k+1)\) now yields
+\[
+ \chi'_{\mathrm{st}}(T(12k+1,12k+1))=7 .
+\]
+There are infinitely many such \(k\) beyond each proposed threshold.
+This disproves Conjecture~3.

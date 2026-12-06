@@ -1,0 +1,17 @@
+# The star chromatic index of every product of two cycles
+
+Tatsuhiko Takimoto · v1.0.0 · [日本語](README.ja.md)
+
+For every pair of integers `w,n ≥ 3`, how many colors does a star edge-coloring of the torus `C_w □ C_n` need? Let `a` be the shorter circumference and `b` the longer. When `a < 20`, Table 1 gives all heights `b` at which six colors suffice. When both circumferences are at least 20, the answer is six exactly when both are multiples of three, both are even with at least one divisible by four, or at least one is divisible by twelve. Every other pair requires seven colors. [Paper, Theorem 1 and Table 1](paper.pdf)
+
+For each integer `k ≥ 2`, the pair `(12k+1,12k+1)` requires seven colors. These squares exceed any proposed common threshold, giving counterexamples to Conjecture 3 of Holub, Lužar, Mihaliková, Mockovčiaková and Soták. Their repetition and insertion lemmas and their palette bounds are used in the proof. The classification concerns simple cycles with both axes periodic. Free-ended cylinders and grids with other boundary conditions are outside its scope. [Holub et al., arXiv:2005.02864v2](https://arxiv.org/abs/2005.02864v2)
+
+An earlier literature check attributes the six-color construction at height 12 for every width `m ≥ 36` to the ProbXiv post ending in `-3`. For the post ending in `-2`, the check records a six-color table for `C₁₃ □ C₁₂` and the `C₄ □ C₁₂` obtained by closing its first four columns. To derive the same range from that table, the width-four coloring must be contained in the width-thirteen coloring in the sense of Lemma 2 of Holub et al., with the closing-edge colors matching at the seam in every row. Under this hypothesis, repetition and insertion give widths `4a + 13b` for nonnegative integers `a,b` with `a+b > 0`. The widths 36 through 39 use 0, 1, 2 and 3 copies of width 13 with 9, 6, 3 and 0 copies of width 4, respectively. Adding four repeatedly gives every larger width. This height-twelve construction overlaps Conjectures 1 and 2. Both pages returned HTTP 402 on 2026-11-30, leaving the posted seam colors unverified. [Height-twelve range](https://probxiv.com/problems/star-edge-coloring-of-square-grids-3) · [Coloring table](https://probxiv.com/problems/star-edge-coloring-of-square-grids-2)
+
+## Reproduction
+
+From this directory run `python3 -B verify_manifest.py` to check the files and the color string linked by entries 14 and 15. A successful check reports `28 files verified, witnesses 14 and 15 checked`. Run `python3 -B reproduce.py /tmp/torus-reader-copy` with a new or empty destination to rebuild the PDF, tables, ledger, finite-check results and inventory. The builder checks the final TeX log and removes it before writing the inventory. The finite checks compare the short-width table and the two residue classifications. The proof sections give the arguments for unbounded heights. [Verification commands and dependencies](VERIFY.md) · [Source ledger](claims.json) · [Finite checks and PDF fingerprint](results.json) · [Reproduction notes](REPRODUCE.md)
+
+## AI use and responsibility
+
+AI tools contributed to the computations, proof drafts and manuscript. Claude reviewed the conclusions on the large tori and width 18. Codex prepared this edition, linked the color string to the ledger, and ran the reproduction checks. Tatsuhiko Takimoto takes responsibility for the manuscript and its mathematical claims. [Citation](CITATION.cff) · [Licenses and third-party notices](LICENSE)
